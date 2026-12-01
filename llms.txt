@@ -11,6 +11,28 @@
 - [About](https://lmshandling.com/about): about Nibaha Haq
 - [Contact](https://lmshandling.com/contact): WhatsApp 0329 5209868 and email
 
+## Course guides
+- [All guides](https://lmshandling.com/blog/): midterm and finalterm preparation guides by course code
+- [CS101 Introduction to Computing](https://lmshandling.com/blog/cs101-introduction-to-computing-notes): topics, preparation steps and FAQs
+- [CS201 Introduction to Programming](https://lmshandling.com/blog/cs201-introduction-to-programming-notes): topics, preparation steps and FAQs
+- [CS301 Data Structures](https://lmshandling.com/blog/cs301-data-structures-notes): topics, preparation steps and FAQs
+- [CS401 Computer Architecture and Assembly Language](https://lmshandling.com/blog/cs401-computer-architecture-and-assembly-language-notes): topics, preparation steps and FAQs
+- [CS402 Theory of Automata](https://lmshandling.com/blog/cs402-theory-of-automata-notes): topics, preparation steps and FAQs
+- [CS411 Visual Programming](https://lmshandling.com/blog/cs411-visual-programming-notes): topics, preparation steps and FAQs
+- [CS601 Data Communication](https://lmshandling.com/blog/cs601-data-communication-notes): topics, preparation steps and FAQs
+- [CS614 Data Warehousing](https://lmshandling.com/blog/cs614-data-warehousing-notes): topics, preparation steps and FAQs
+- [ECO401 Economics](https://lmshandling.com/blog/eco401-economics-notes): topics, preparation steps and FAQs
+- [ENG101 English Comprehension](https://lmshandling.com/blog/eng101-english-comprehension-notes): topics, preparation steps and FAQs
+- [ISL201 Islamic Studies](https://lmshandling.com/blog/isl201-islamic-studies-notes): topics, preparation steps and FAQs
+- [MCM301 Communication Skills](https://lmshandling.com/blog/mcm301-communication-skills-notes): topics, preparation steps and FAQs
+- [MGT101 Financial Accounting](https://lmshandling.com/blog/mgt101-financial-accounting-notes): topics, preparation steps and FAQs
+- [MGT201 Financial Management](https://lmshandling.com/blog/mgt201-financial-management-notes): topics, preparation steps and FAQs
+- [MGT211 Introduction to Business](https://lmshandling.com/blog/mgt211-introduction-to-business-notes): topics, preparation steps and FAQs
+- [MGT662 Supply Chain Management](https://lmshandling.com/blog/mgt662-supply-chain-management-notes): topics, preparation steps and FAQs
+- [PAK301 Pakistan Studies](https://lmshandling.com/blog/pak301-pakistan-studies-notes): topics, preparation steps and FAQs
+- [PSY101 Introduction to Psychology](https://lmshandling.com/blog/psy101-introduction-to-psychology-notes): topics, preparation steps and FAQs
+- [STA301 Statistics and Probability](https://lmshandling.com/blog/sta301-statistics-and-probability-notes): topics, preparation steps and FAQs
+
 ## Contact
 - WhatsApp: https://wa.me/923295209868
 - Email: nibahahaqvu1@gmail.com
