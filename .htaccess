@@ -27,6 +27,14 @@ RewriteRule ^(.+)/index(\.html)?$ /$1/ [R=301,L]
 # Renamed Notes page: old addresses go to /notes
 RewriteRule ^(store|vu-notes)/?$ /notes [R=301,L,NC]
 
+# Old addresses that have a same-topic replacement
+RewriteRule ^services/lms-services(\.html)?/?$ /services/lms-guidance [R=301,L,NC]
+RewriteRule ^blog/cs101-mcqs-objective-notes(\.html)?/?$ /blog/cs101-introduction-to-computing-notes [R=301,L,NC]
+RewriteRule ^blog/cs201-midterm-finalterm-notes(\.html)?/?$ /blog/cs201-introduction-to-programming-notes [R=301,L,NC]
+RewriteRule ^blog/cs401-computer-architecture-assembly-notes(\.html)?/?$ /blog/cs401-computer-architecture-and-assembly-language-notes [R=301,L,NC]
+RewriteRule ^blog/mgt201-principles-of-management-notes(\.html)?/?$ /blog/mgt201-financial-management-notes [R=301,L,NC]
+RewriteRule ^blog/sta301-statistics-notes(\.html)?/?$ /blog/sta301-statistics-and-probability-notes [R=301,L,NC]
+
 # Remove .html extension from URLs
 # If file exists with .html, serve it without showing .html
 RewriteCond %{REQUEST_FILENAME} !-d
