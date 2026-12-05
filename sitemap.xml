@@ -127,6 +127,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lmshandling.com/blog/how-to-handle-your-lms</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lmshandling.com/blog/cs101-introduction-to-computing-notes</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>

@@ -21,6 +21,7 @@
 - [GPA vs CGPA](https://lmshandling.com/blog/gpa-vs-cgpa-difference-and-calculation): study guide
 - [How to Improve CGPA](https://lmshandling.com/blog/how-to-improve-cgpa): study guide
 - [CGPA 1 to 3 Timeline](https://lmshandling.com/blog/cgpa-1-to-3-timeline): study guide
+- [Handle Your Own LMS](https://lmshandling.com/blog/how-to-handle-your-lms): study guide
 - [CS101 Introduction to Computing](https://lmshandling.com/blog/cs101-introduction-to-computing-notes): topics, preparation steps and FAQs
 - [CS201 Introduction to Programming](https://lmshandling.com/blog/cs201-introduction-to-programming-notes): topics, preparation steps and FAQs
 - [CS301 Data Structures](https://lmshandling.com/blog/cs301-data-structures-notes): topics, preparation steps and FAQs
