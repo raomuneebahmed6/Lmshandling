@@ -46,3 +46,6 @@
   html body .main-nav .nav-item .dropdown{display:grid!important;opacity:1;visibility:visible;transform:none;position:static}
   html body .main-nav .nav-item>a{border-bottom:0;padding-bottom:.2rem}
 }
+
+/* flat desktop menu: tighten on narrow desktops so all items fit */
+@media (min-width:1025px) and (max-width:1200px){html body .main-nav{font-size:.8rem;gap:.5rem}}

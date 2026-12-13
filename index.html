@@ -898,6 +898,7 @@ html body main>.journey{padding-top:1.2rem;padding-bottom:1.2rem}
 </script>
 <style id="svc-three">#services .svc-three{grid-template-columns:repeat(3,1fr);grid-template-rows:auto}#services .svc-three .service-card:nth-child(1){grid-row:auto}#services .svc-three .service-card:nth-child(4){grid-column:auto}@media (max-width:860px){#services .svc-three{grid-template-columns:1fr}}.achieve-grid{grid-template-columns:1fr!important}</style>
 <style id="mobile-menu-open">@media (max-width:1024px){html body .main-nav .nav-item .dropdown{display:grid!important;opacity:1;visibility:visible;transform:none;position:static}html body .main-nav .nav-item>a{border-bottom:0;padding-bottom:.2rem}}</style>
+<style id="flat-menu">@media (min-width:1025px) and (max-width:1200px){html body .main-nav{font-size:.8rem;gap:.5rem}}</style>
 </head>
 <body>
 
@@ -922,21 +923,12 @@ html body main>.journey{padding-top:1.2rem;padding-bottom:1.2rem}
   <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
   <nav class="main-nav" id="mainNav" aria-label="Main navigation">
     <a href="/">Home</a>
-    <div class="nav-item"><a href="/notes">Preparation Notes ▾</a>
-      <div class="dropdown">
-        <a href="/notes">Buy Notes by Code</a>
-        <a href="/services/midterm-files">Midterm Notes</a>
-        <a href="/services/finalterm-files">Finalterm Notes</a>
-      </div>
-    </div>
-    <div class="nav-item"><a href="/services/">Services ▾</a>
-      <div class="dropdown">
-        <a href="/services/lms-guidance">LMS Guidance</a>
-        <a href="/services/final-year-project">Project Guidance</a>
-        <a href="/cgpa-calculator">CGPA Calculator</a>
-        <a href="/services/">All Services</a>
-      </div>
-    </div>
+    <a href="/notes">Notes</a>
+    <a href="/services/midterm-files">Midterm</a>
+    <a href="/services/finalterm-files">Finalterm</a>
+    <a href="/services/lms-guidance">LMS Guidance</a>
+    <a href="/services/final-year-project">Project Guidance</a>
+    <a href="/cgpa-calculator">CGPA Calculator</a>
     <a href="/blog/">Blog</a>
     <a href="/results">Results</a>
     <a href="/about">About</a>
