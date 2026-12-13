@@ -897,6 +897,7 @@ html body main>.journey{padding-top:1.2rem;padding-bottom:1.2rem}
     })(window, document, "clarity", "script", "za3txclxzp");
 </script>
 <style id="svc-three">#services .svc-three{grid-template-columns:repeat(3,1fr);grid-template-rows:auto}#services .svc-three .service-card:nth-child(1){grid-row:auto}#services .svc-three .service-card:nth-child(4){grid-column:auto}@media (max-width:860px){#services .svc-three{grid-template-columns:1fr}}.achieve-grid{grid-template-columns:1fr!important}</style>
+<style id="mobile-menu-open">@media (max-width:1024px){html body .main-nav .nav-item .dropdown{display:grid!important;opacity:1;visibility:visible;transform:none;position:static}html body .main-nav .nav-item>a{border-bottom:0;padding-bottom:.2rem}}</style>
 </head>
 <body>
 
@@ -1510,7 +1511,6 @@ safe("mobile-menu", () => {
   mainNav.querySelectorAll("a").forEach(a => a.addEventListener("click", e => {
     if (window.innerWidth > 860) return;
     const parent = a.closest(".nav-item");
-    if (parent && a.parentElement === parent){ e.preventDefault(); parent.classList.toggle("open"); return; }
     mainNav.classList.remove("open");
     menuToggle.classList.remove("open");
     document.body.style.overflow = "";

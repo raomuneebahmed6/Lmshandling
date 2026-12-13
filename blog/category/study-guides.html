@@ -485,7 +485,7 @@ a,button,.btn{transition-property:color,background-color,border-color,box-shadow
 <style id="img-dims">:where(img[width][height]){height:auto}</style>
 <style id="tap-targets">@media (max-width:860px){.footer-col a{padding:.32rem 0}}</style>
 <link rel="stylesheet" href="/assets/page-layout.css?v=1">
-<link rel="stylesheet" href="/assets/hero-fill.css?v=6">
+<link rel="stylesheet" href="/assets/hero-fill.css?v=7">
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -865,7 +865,6 @@ safe("mobile-menu", () => {
   mainNav.querySelectorAll("a").forEach(a => a.addEventListener("click", e => {
     if (window.innerWidth > 860) return;
     const parent = a.closest(".nav-item");
-    if (parent && a.parentElement === parent){ e.preventDefault(); parent.classList.toggle("open"); return; }
     mainNav.classList.remove("open");
     menuToggle.classList.remove("open");
     document.body.style.overflow = "";

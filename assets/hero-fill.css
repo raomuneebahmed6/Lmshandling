@@ -40,3 +40,9 @@
 .fac-grid{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:1.1rem}
 @media (max-width:1024px){.fac-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.fac-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* mobile menu: show the dropdown items directly, no tap needed */
+@media (max-width:1024px){
+  html body .main-nav .nav-item .dropdown{display:grid!important;opacity:1;visibility:visible;transform:none;position:static}
+  html body .main-nav .nav-item>a{border-bottom:0;padding-bottom:.2rem}
+}
