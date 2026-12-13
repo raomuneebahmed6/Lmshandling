@@ -18,6 +18,7 @@
 - [All guides](https://lmshandling.com/blog/): midterm and finalterm preparation guides by course code
 - [Exam Preparation Guide](https://lmshandling.com/blog/midterm-finalterm-exam-preparation-guide): study guide
 - [Past Papers vs Code-Wise Notes](https://lmshandling.com/blog/past-papers-vs-code-wise-notes): study guide
+- [MCQ and Past Paper Practice Guide](https://lmshandling.com/blog/mcq-and-past-paper-practice-guide): study guide
 - [Midterm Notes Guide](https://lmshandling.com/blog/midterm-notes-preparation-guide): study guide
 - [Finalterm Notes Guide](https://lmshandling.com/blog/finalterm-notes-preparation-guide): study guide
 - [How to Use Course Handouts](https://lmshandling.com/blog/how-to-use-course-handouts): study guide
