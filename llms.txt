@@ -11,6 +11,7 @@
 - [Final Year Project Help and Guidance](https://lmshandling.com/services/final-year-project): topic, proposal, planning, documentation structure and viva guidance; the project is the student's own work
 - [CGPA Calculator](https://lmshandling.com/cgpa-calculator): free semester GPA and cumulative CGPA estimator on a 4.0 scale
 - [Student Results](https://lmshandling.com/results): real CGPA results from students who prepared with the notes
+- [Student Reviews](https://lmshandling.com/reviews): student feedback after Fall 2026 midterms
 - [About](https://lmshandling.com/about): about Nibaha Haq
 - [Contact](https://lmshandling.com/contact): WhatsApp 0329 5209868 and email
 
@@ -54,6 +55,17 @@
 - [MGT662 Supply Chain Management](https://lmshandling.com/blog/mgt662-supply-chain-management-notes): topics, preparation steps and FAQs
 - [PAK301 Pakistan Studies](https://lmshandling.com/blog/pak301-pakistan-studies-notes): topics, preparation steps and FAQs
 - [PSY101 Introduction to Psychology](https://lmshandling.com/blog/psy101-introduction-to-psychology-notes): topics, preparation steps and FAQs
+- [ACC501 Accounting](https://lmshandling.com/blog/acc501-accounting-notes): preparation steps and FAQs
+- [PSY403 Psychology](https://lmshandling.com/blog/psy403-psychology-notes): preparation steps and FAQs
+- [PSY405 Psychology](https://lmshandling.com/blog/psy405-psychology-notes): preparation steps and FAQs
+- [PAK302 Pakistan Studies](https://lmshandling.com/blog/pak302-pakistan-studies-notes): preparation steps and FAQs
+- [ISL202 Islamic Studies](https://lmshandling.com/blog/isl202-islamic-studies-notes): preparation steps and FAQs
+- [EDU403 Education](https://lmshandling.com/blog/edu403-education-notes): preparation steps and FAQs
+- [CS205 Information Security](https://lmshandling.com/blog/cs205-information-security-notes): preparation steps and FAQs
+- [MGT627 Project Management](https://lmshandling.com/blog/mgt627-project-management-notes): preparation steps and FAQs
+- [ENG504 Second Language Acquisition](https://lmshandling.com/blog/eng504-second-language-acquisition-notes): preparation steps and FAQs
+- [ENG507 Phonetics and Phonology](https://lmshandling.com/blog/eng507-phonetics-and-phonology-notes): preparation steps and FAQs
+- [ENG510 Sociolinguistics](https://lmshandling.com/blog/eng510-sociolinguistics-notes): preparation steps and FAQs
 - [STA301 Statistics and Probability](https://lmshandling.com/blog/sta301-statistics-and-probability-notes): topics, preparation steps and FAQs
 
 ## Contact
