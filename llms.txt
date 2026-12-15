@@ -71,3 +71,80 @@
 ## Contact
 - WhatsApp: https://wa.me/923295209868
 - Email: nibahahaqvu1@gmail.com
+
+## VU guides and degree pages
+- [CS519 Final Year Project Guide 2026](https://lmshandling.com/blog/cs519-final-year-project-guide): CS519 Final Year Project at VU: proposal, development, report and viva, explained stage by stage. 0 rejections in 3 years, real approved cas
+- [CS621 Notes: Midterm & Finalterm Guide 2026](https://lmshandling.com/blog/cs621-parallel-distributed-computing-notes): CS621 (Parallel and Distributed Computing) midterm and finalterm notes: code-wise Objective and Subjective files matched to VU's own lecture
+- [CS625 Notes: Midterm & Finalterm Guide 2026](https://lmshandling.com/blog/cs625-professional-practices-notes): CS625 (Professional Practices) midterm and finalterm notes: code-wise Objective and Subjective files matched to VU's own lecture content and
+- [Virtual University Admission Guide 2026](https://lmshandling.com/blog/virtual-university-admission-guide): Virtual University (VU) admission guide: eligibility, admission fee, online form, required documents, and final submission for BS, ADP, MCS,
+- [VU Admission Eligibility Criteria 2026](https://lmshandling.com/blog/vu-admission-eligibility-criteria-2026): VU admission eligibility criteria 2026: BS, MS and MPhil requirements, minimum percentage, CGPA, entry test, and lateral entry options expla
+- [VU Assignment Guide: Format, Plagiarism Rules](https://lmshandling.com/blog/vu-assignment-guide): How VU assignments work on VULMS: formatting rules, submission steps, the similarity/plagiarism check, deadlines, and how to write a high-sc
+- [VU Attendance Guide: How VULMS Tracks Lectures](https://lmshandling.com/blog/vu-attendance-guide): How VU lecture attendance works on VULMS: what counts as attendance, why staying current matters, where to check it, and common mistakes to 
+- [VU Azad Kashmir Midterm Reschedule: 28 Sept](https://lmshandling.com/blog/vu-azad-kashmir-midterm-reschedule-2026): VU rescheduled Spring 2026 Midterm exams for Azad Kashmir students hit by internet disruptions, starting 28 September. Datesheet delivery, c
+- [VU CGPA 1.0 to 3.0: How Many Semesters?](https://lmshandling.com/blog/vu-cgpa-1-to-3-timeline): Why raising a low VU CGPA toward 3.0 is realistic within a few semesters early in your degree, and how consistent LMS and exam support helps
+- [How to Improve Your VU CGPA: A Practical Guide](https://lmshandling.com/blog/vu-cgpa-improve-guide): How to improve your VU CGPA: where the easy marks are (quizzes, GDBs, assignments), how exam prep quality shifts your grade band, and how to
+- [VU Compulsory Courses: PAK301, ISL201, ENG101](https://lmshandling.com/blog/vu-compulsory-courses-guide): What VU's PAK301, ISL201 and ENG101 compulsory courses cover, taken across nearly every program, and how to prepare each for midterm and fin
+- [VU Course Selection Dates 2026: 18 Sep & 8 Oct](https://lmshandling.com/blog/vu-course-selection-dates-2026): VU course selection opened 18 September 2026 for most students, and 8 October for Summer Semester students after their new session starts.
+- [VU Datesheet Login: Check Your Exam Schedule 2026](https://lmshandling.com/blog/vu-datesheet-guide): VU datesheet login explained: check your exam schedule, pick city, center, date and time on the datesheet portal, and how it differs from VU
+- [Failed a Subject in VU? F Grade, Repeat and CGPA Impact](https://lmshandling.com/blog/vu-failed-subject-guide): Failed a course in your VU result? What an F grade does to your CGPA, repeat versus improvement, how probation works and the exact steps to 
+- [VU Fall 2026 Admissions Deadline Extended](https://lmshandling.com/blog/vu-fall-2026-admission-final-days): VU extended the Fall 2026 admissions deadline a second time, to 10 October 2026. What changed, who it covers, and what to do if you'd writte
+- [VU Fall 2026 Admissions: Key Dates & Programs](https://lmshandling.com/blog/vu-fall-2026-admissions-open): VU Fall 2026 admissions deadline extended again to 10 October 2026. See what's changed, plus the full ADP, diploma, MS and BS-lateral progra
+- [VU Fall 2026 Midterm Datesheet: When and How to Check](https://lmshandling.com/blog/vu-fall-2026-midterm-datesheet): VU Fall 2026 midterm datesheet: Mid-Term is listed for 7 December 2026. How to choose your exam city, center, date and time on datesheet.vu.
+- [VU Fall 2026 Midterm Result Date: When Will It Be Out?](https://lmshandling.com/blog/vu-fall-2026-midterm-result-date): VU Fall 2026 midterm result date: Mid-Term is listed for 7 December 2026. What happened with Summer 2026, where to check marks on VULMS, and
+- [VU Academic Calendar Fall 2026: Classes, Mids, Finals](https://lmshandling.com/blog/vu-fall-2026-semester-calendar): VU academic calendar Fall 2026: classes from 12 October, add/drop until 21 October, Mid-Term 7 December, Final-Term 25 January 2027, results
+- [VU Fee Structure Guide 2026](https://lmshandling.com/blog/vu-fee-structure-guide): VU's official fee structure for BS, ADP, Masters, MS and PhD: admission, registration, security and tuition fee per credit hour, effective S
+- [VU FYP Guide: Proposal, OAR, PPT & Viva](https://lmshandling.com/blog/vu-final-year-project-fyp-guide): A complete VU FYP roadmap: choosing an organization, writing an OAR/Internship Report that doesn't get rejected, PPT prep, and viva, with re
+- [VU Finalterm Notes PDF 2026 (Download)](https://lmshandling.com/blog/vu-finalterm-notes-pdf-2026): Download VU finalterm notes PDF 2026 for all subjects: solved Objective MCQs and Subjective short & long questions, code-wise, matched to VU
+- [VU GDB Guide: How to Score High on VULMS](https://lmshandling.com/blog/vu-gdb-graded-discussion-board-guide): How VU GDB (Graded Discussion Board) works on VULMS, the word limit, deadline, marking criteria, plagiarism rules, and how to write a high-s
+- [What is GDB in VU? Meaning and Submission Format 2026](https://lmshandling.com/blog/vu-gdb-submission-format): GDB stands for Graded Discussion Board in VU. How to write and submit a GDB on VULMS: opening stance, supporting points, closing line, plagi
+- [VU GPA vs CGPA: Difference & How to Calculate](https://lmshandling.com/blog/vu-gpa-vs-cgpa-guide): VU GPA vs CGPA explained: what each one measures, why they can look different on your result, and where to check both correctly on VULMS.
+- [VU Handouts: Find Them on VULMS and How to Use Them](https://lmshandling.com/blog/vu-handouts-guide): VU handouts explained: what course handouts are, where to find them on VULMS, how to study from them, and course-wise guides for CS, MGT, ST
+- [VU Important Dates 2026: Fall Mids 7 Dec, Finals 25 Jan](https://lmshandling.com/blog/vu-important-dates-2026): VU important dates 2026: Fall 2026 Mid-Term 7 December, Final-Term 25 January 2027, results 25 February, plus Summer 2026 LMS blocking, mids
+- [VU MBA Admission 2026: Eligibility & Apply](https://lmshandling.com/blog/vu-mba-admission-2026): VU MBA admission 2026: eligibility, specializations (Marketing, Finance, HR), program structure, fee, and how to apply for Virtual Universit
+- [VU Midterm & Finalterm Exam Prep Guide](https://lmshandling.com/blog/vu-midterm-finalterm-exam-preparation-guide): A practical guide to VU midterm and finalterm exam preparation: how VU exams work, a smart study strategy, and how code-wise exam files help
+- [VU Midterm Notes PDF Fall 2026 (Download)](https://lmshandling.com/blog/vu-midterm-notes-pdf-fall-2026): Download VU midterm notes PDF for Fall 2026, all subjects: solved Objective MCQs and Subjective short & long questions, code-wise, matched t
+- [VU Past Papers vs Code-Wise Exam Files](https://lmshandling.com/blog/vu-past-papers-vs-code-wise-files): VU past papers vs code-wise Midterm and Finalterm files: what free past papers are good for, their limits, and when code-wise files help mor
+- [Virtual University Pros and Cons](https://lmshandling.com/blog/vu-pros-and-cons): Honest pros and cons of Virtual University Pakistan (VU): flexibility, cost, and self-discipline needed, to help you decide if VU fits your 
+- [VU Quiz Guide: How VULMS Quizzes Work](https://lmshandling.com/blog/vu-quiz-guide): How VU quizzes work on VULMS: where to find them, the activation window, MCQ format, how to prepare efficiently, and mistakes that cost mark
+- [VULMS Login Result: How to Check Your VU Result](https://lmshandling.com/blog/vu-result-guide): VULMS login result: log in, open your Grade Book and read your VU course marks, grades and GPA, plus what to do if your CGPA is not showing.
+- [VU Scholarship 2026: Merit and Need-Based, How to Apply](https://lmshandling.com/blog/vu-scholarship-guide): VU scholarships explained: Merit-Based and Need-Based eligibility, CGPA and marks needed, how much tuition fee is covered, how to apply and 
+- [VU Semester Freeze 2026: Rules, Fee and How to Freeze](https://lmshandling.com/blog/vu-semester-freeze-guide): VU semester freeze rules: who is eligible, how many semesters you can freeze, fee impact, the VULMS steps, and what happens if you do not re
+- [VU Spring 2027 Admission: Eligibility and How to Apply](https://lmshandling.com/blog/vu-spring-2027-admission): VU Spring 2027 admission guide: eligibility for BS, ADP, MS and MPhil, documents to prepare, the official apply steps at vu.edu.pk/apply, an
+- [VU Summer Semester Deadline Extended to 22 Sep](https://lmshandling.com/blog/vu-summer-semester-deadline-extension-2026): VU has extended the Summer Semester 2026 admission deadline from 15 to 22 September 2026, giving students one extra week to register on VULM
+- [VU Summer Semester Fee Structure 2026](https://lmshandling.com/blog/vu-summer-semester-fee-structure): How VU summer semester fee works in 2026: per credit hour tuition, enrollment and exam fee, a worked example for 1 and 2 subjects, and how t
+- [VU Summer Semester 2026 Final Result](https://lmshandling.com/blog/vu-summer-semester-final-result-2026): VU's Summer Semester 2026 Final Result lands 7 October: how your grade is calculated, where to check it on VULMS, and what to do if marks ar
+- [VU Summer 2026 Finals: 3-4 October Datesheet](https://lmshandling.com/blog/vu-summer-semester-finals-datesheet-2026): VU Summer Semester 2026 Finals run 3-4 October. When the datesheet appears on VU's separate portal, what to expect, and what's next: new ses
+- [VU Summer Semester Finalterm Reschedule: 7 Oct](https://lmshandling.com/blog/vu-summer-semester-finalterm-reschedule-2026): VU rescheduled the Summer Semester 2026 Finalterm exam via a notice posted 6 October, with the paper now set for 7 October. Confirm your exa
+- [VU Summer 2026 Mids: 12-13 September Guide](https://lmshandling.com/blog/vu-summer-semester-mids-2026): VU Summer Semester 2026 Mids were held 12-13 September. What the exam format covered, common mistakes to avoid, and what's next before Final
+- [VU Midterm Result 2026: Date and How to Check](https://lmshandling.com/blog/vu-summer-semester-midterm-result-2026): VU Summer 2026 midterm result came with the Finalterm result on 7 October, not separately. Timeline, how to check your Grade Book, and what 
+- [VULMS Summer Semester 2026 Registration and Fall 2026 Dates](https://lmshandling.com/blog/vu-summer-semester-registration-guide): VULMS summer semester 2026 registration steps and fee, plus Fall 2026 dates: classes began 12 Oct, add/drop closed 21 Oct, Mid-Term 7 Dec. H
+- [VU Summer Semester Schedule 2026](https://lmshandling.com/blog/vu-summer-semester-schedule): VU Summer Semester schedule 2026 in one timeline: fee blocking, Mids, Finals, results and course selection dates, and what to confirm on VUL
+- [VULMS Login ID and Password: Official Link and Fixes](https://lmshandling.com/blog/vulms-login-guide): VULMS login ID and password explained: the official vulms.vu.edu.pk login, what your login ID is, how to reset a forgotten password and fix 
+- [What is VULMS? Virtual University LMS Explained](https://lmshandling.com/blog/what-is-vulms): What is VULMS? VU's learning management system at vulms.vu.edu.pk: video lectures, quizzes, assignments, GDBs, attendance and results. What 
+
+- [Accounting Finance](https://lmshandling.com/degrees/accounting-finance)
+- [Bed Hons Early Childhood](https://lmshandling.com/degrees/bed-hons-early-childhood)
+- [Bed Hons Elementary](https://lmshandling.com/degrees/bed-hons-elementary)
+- [Bioinformatics](https://lmshandling.com/degrees/bioinformatics)
+- [Biotechnology](https://lmshandling.com/degrees/biotechnology)
+- [Business Administration](https://lmshandling.com/degrees/business-administration)
+- [Commerce](https://lmshandling.com/degrees/commerce)
+- [Computer Science](https://lmshandling.com/degrees/computer-science)
+- [Data Science](https://lmshandling.com/degrees/data-science)
+- [Economics](https://lmshandling.com/degrees/economics)
+- [English Applied Linguistics](https://lmshandling.com/degrees/english-applied-linguistics)
+- [Faculty Arts](https://lmshandling.com/degrees/faculty-arts)
+- [Faculty Csit](https://lmshandling.com/degrees/faculty-csit)
+- [Faculty Education](https://lmshandling.com/degrees/faculty-education)
+- [Faculty Management](https://lmshandling.com/degrees/faculty-management)
+- [Faculty Science](https://lmshandling.com/degrees/faculty-science)
+- [Information Technology](https://lmshandling.com/degrees/information-technology)
+- [Islamic Studies](https://lmshandling.com/degrees/islamic-studies)
+- [Mass Communication](https://lmshandling.com/degrees/mass-communication)
+- [Mathematics](https://lmshandling.com/degrees/mathematics)
+- [Psychology](https://lmshandling.com/degrees/psychology)
+- [Public Administration](https://lmshandling.com/degrees/public-administration)
+- [Sociology](https://lmshandling.com/degrees/sociology)
+- [Software Engineering](https://lmshandling.com/degrees/software-engineering)
+- [Statistics](https://lmshandling.com/degrees/statistics)
+- [Zoology](https://lmshandling.com/degrees/zoology)

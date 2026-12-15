@@ -21,13 +21,14 @@ RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # Folder index pages live at the folder URL, so /index and /blog/index redirect there
-RewriteRule ^index(\.html)?$ / [R=301,L]
 RewriteRule ^(.+)/index(\.html)?$ /$1/ [R=301,L]
 
 # Renamed Notes page: old addresses go to /notes
 RewriteRule ^(store|vu-notes)/?$ /notes [R=301,L,NC]
 
 # Old addresses that have a same-topic replacement
+RewriteRule ^index(\.html)?$ / [R=301,L]
+RewriteRule ^blog/category/course-code-guides(\.html)?/?$ /blog/ [R=301,L,NC]
 RewriteRule ^services/lms-services(\.html)?/?$ /services/lms-guidance [R=301,L,NC]
 RewriteRule ^blog/cs101-mcqs-objective-notes(\.html)?/?$ /blog/cs101-introduction-to-computing-notes [R=301,L,NC]
 RewriteRule ^blog/cs201-midterm-finalterm-notes(\.html)?/?$ /blog/cs201-introduction-to-programming-notes [R=301,L,NC]
@@ -36,27 +37,7 @@ RewriteRule ^blog/mgt201-principles-of-management-notes(\.html)?/?$ /blog/mgt201
 RewriteRule ^blog/sta301-statistics-notes(\.html)?/?$ /blog/sta301-statistics-and-probability-notes [R=301,L,NC]
 
 # Old guide addresses now served by new pages
-RewriteRule ^blog/vu-assignment-guide(.html)?/?$ /blog/assignment-writing-and-submission-guide [R=301,L,NC]
-RewriteRule ^blog/vu-quiz-guide(.html)?/?$ /blog/online-quiz-preparation-guide [R=301,L,NC]
-RewriteRule ^blog/vu-gdb-graded-discussion-board-guide(.html)?/?$ /blog/graded-discussion-board-guide [R=301,L,NC]
-RewriteRule ^blog/vu-gdb-submission-format(.html)?/?$ /blog/graded-discussion-board-guide [R=301,L,NC]
-RewriteRule ^blog/vu-attendance-guide(.html)?/?$ /blog/lecture-attendance-tracking-guide [R=301,L,NC]
-RewriteRule ^blog/vu-failed-subject-guide(.html)?/?$ /blog/failed-subject-recovery-guide [R=301,L,NC]
-RewriteRule ^blog/vu-semester-freeze-guide(.html)?/?$ /blog/semester-freeze-guide [R=301,L,NC]
-RewriteRule ^blog/vu-compulsory-courses-guide(.html)?/?$ /blog/compulsory-courses-notes-guide [R=301,L,NC]
-RewriteRule ^blog/vu-result-guide(.html)?/?$ /blog/how-to-check-your-results-guide [R=301,L,NC]
-RewriteRule ^blog/vu-datesheet-guide(.html)?/?$ /blog/exam-date-sheet-guide [R=301,L,NC]
-RewriteRule ^blog/vu-summer-semester-registration-guide(.html)?/?$ /blog/summer-semester-guide [R=301,L,NC]
-RewriteRule ^blog/vu-handouts-guide(.html)?/?$ /blog/how-to-use-course-handouts [R=301,L,NC]
-RewriteRule ^blog/vu-cgpa-improve-guide(.html)?/?$ /blog/how-to-improve-cgpa [R=301,L,NC]
-RewriteRule ^blog/vu-gpa-vs-cgpa-guide(.html)?/?$ /blog/gpa-vs-cgpa-difference-and-calculation [R=301,L,NC]
-RewriteRule ^blog/vu-cgpa-1-to-3-timeline(.html)?/?$ /blog/cgpa-1-to-3-timeline [R=301,L,NC]
-RewriteRule ^blog/vu-midterm-finalterm-exam-preparation-guide(.html)?/?$ /blog/midterm-finalterm-exam-preparation-guide [R=301,L,NC]
-RewriteRule ^blog/vu-past-papers-vs-code-wise-files(.html)?/?$ /blog/past-papers-vs-code-wise-notes [R=301,L,NC]
-RewriteRule ^blog/vu-midterm-notes-pdf-fall-2026(.html)?/?$ /services/midterm-files [R=301,L,NC]
-RewriteRule ^blog/vu-finalterm-notes-pdf-2026(.html)?/?$ /services/finalterm-files [R=301,L,NC]
 RewriteRule ^blog/vu-help-guide(.html)?/?$ /services/ [R=301,L,NC]
-RewriteRule ^blog/vu-final-year-project-fyp-guide(.html)?/?$ /services/final-year-project [R=301,L,NC]
 RewriteRule ^blog/vu-course-selection-book-lms-handling-2026(.html)?/?$ /services/lms-guidance [R=301,L,NC]
 
 # Remove .html extension from URLs
