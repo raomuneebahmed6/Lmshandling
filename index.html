@@ -900,7 +900,7 @@ html body main>.journey{padding-top:1.2rem;padding-bottom:1.2rem}
 <style id="mobile-menu-open">@media (max-width:1024px){html body .main-nav .nav-item .dropdown{display:grid!important;opacity:1;visibility:visible;transform:none;position:static}html body .main-nav .nav-item>a{border-bottom:0;padding-bottom:.2rem}}</style>
 <style id="flat-menu">.scroll-progress{display:none!important}html body .top-bar.hide{transition:none!important;opacity:0;visibility:hidden}@media (min-width:1025px) and (max-width:1200px){html body .main-nav{font-size:.8rem;gap:.5rem}}</style>
 <link rel="stylesheet" href="/assets/reviews.css?v=4">
-<style id="home-sections-fix">
+<style id="home-sections-fix">/* nav underline: exactly under the text */html body .main-nav>a::after,html body .main-nav .nav-item>a::after{left:0!important;right:0!important;width:auto!important;bottom:-4px!important}html body .main-nav>a:hover::after,html body .main-nav .nav-item>a:hover::after{width:auto!important}
 /* semester journey: 4 steps fill the full width */
 html body .journey .timeline{grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;grid-auto-flow:row;grid-auto-columns:auto;overflow:visible}
 html body .journey .step{padding:1rem 1.1rem}
