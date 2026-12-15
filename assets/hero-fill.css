@@ -49,3 +49,7 @@
 
 /* flat desktop menu: tighten on narrow desktops so all items fit */
 @media (min-width:1025px) and (max-width:1200px){html body .main-nav{font-size:.8rem;gap:.5rem}}
+
+/* no stray line above the menu: hide the scroll-progress bar and drop the top bar instantly on scroll */
+.scroll-progress{display:none!important}
+html body .top-bar.hide{transition:none!important;opacity:0;visibility:hidden}
