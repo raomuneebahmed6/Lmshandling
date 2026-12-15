@@ -24,7 +24,7 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteRule ^(.+)/index(\.html)?$ /$1/ [R=301,L]
 
 # Renamed Notes page: old addresses go to /notes
-RewriteRule ^(store|vu-notes)/?$ /notes [R=301,L,NC]
+RewriteRule ^store/?$ /notes [R=301,L,NC]
 
 # Old addresses that have a same-topic replacement
 RewriteRule ^index(\.html)?$ / [R=301,L]
