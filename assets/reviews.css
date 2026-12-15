@@ -17,3 +17,13 @@
 .rv-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .rv-grid .rv-card{flex:none}
 @media (prefers-reduced-motion:reduce){.rv-track{scroll-behavior:auto}}
+
+/* picture reviews + overflow fix on grid layouts */
+.bl-body,.bl-wrap>*{min-width:0}
+.rv-slider,.rv-section{min-width:0;max-width:100%}
+.rv-pic{flex:0 0 min(320px,82%);gap:.5rem;padding:.9rem .9rem .8rem}
+.rv-pic .rv-pct{font-size:1.2rem}
+.rv-pic a{display:block;border-radius:12px;overflow:hidden;background:#0b141a;line-height:0}
+.rv-pic img{display:block;width:100%;height:auto}
+.rv-grid .rv-pic{flex:none}
+@media (max-width:480px){.rv-pic{flex-basis:86%}.rv-nav button{width:44px;height:44px}}
