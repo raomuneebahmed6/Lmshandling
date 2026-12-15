@@ -44,3 +44,22 @@
 .rv-pic .rv-pct{font-size:1.05rem}
 .rv-lb{position:fixed;inset:0;z-index:99999;background:rgba(3,15,30,.9);display:flex;align-items:center;justify-content:center;padding:1rem;cursor:zoom-out}
 .rv-lb .rv-img{width:min(92vw,520px);max-height:90vh;background-size:contain;background-repeat:no-repeat;background-position:center;cursor:zoom-out}
+
+/* v3: continuous marquee like the earlier site, screenshots shown whole (never cropped) */
+.rv-marquee,.rv-static{container-type:normal}
+.rv-marquee{overflow:hidden;position:relative}
+.rv-marquee::before,.rv-marquee::after{content:"";position:absolute;top:0;bottom:0;width:48px;z-index:2;pointer-events:none}
+.rv-marquee::before{left:0;background:linear-gradient(90deg,#F4F8FD,rgba(244,248,253,0))}
+.rv-marquee::after{right:0;background:linear-gradient(-90deg,#F4F8FD,rgba(244,248,253,0))}
+.rv-marquee .rv-track{overflow:visible;width:max-content;scroll-snap-type:none;gap:1rem;padding:.4rem 0 .8rem;animation:rvx var(--rv-dur,90s) linear infinite;will-change:transform}
+@keyframes rvx{from{transform:translateX(0)}to{transform:translateX(calc(-1 * var(--rv-dist,1000px)))}}
+.rv-marquee:hover .rv-track,body.rv-lbopen .rv-marquee .rv-track{animation-play-state:paused}
+.rv-marquee .rv-nav,.rv-static .rv-nav{display:none}
+.rv-static .rv-track{flex-wrap:wrap;justify-content:center;overflow:visible;gap:1rem}
+.rv-marquee .rv-pic,.rv-static .rv-pic{flex:0 0 215px;width:215px;padding:0;border:2px solid rgba(0,68,139,.16);border-radius:16px;overflow:hidden;background:#0b141a;gap:0;box-shadow:0 8px 22px rgba(0,40,90,.12);transition:transform .3s,border-color .3s}
+.rv-marquee .rv-pic:hover,.rv-static .rv-pic:hover{transform:translateY(-5px) scale(1.02);border-color:#f2b705}
+.rv-marquee .rv-pic .rv-top,.rv-marquee .rv-pic figcaption,.rv-static .rv-pic .rv-top,.rv-static .rv-pic figcaption{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.rv-marquee .rv-pic .rv-img,.rv-static .rv-pic .rv-img{border-radius:0;background-size:100% 100%}
+@media (max-width:600px){.rv-marquee .rv-pic,.rv-static .rv-pic{flex-basis:180px;width:180px}}
+@media (prefers-reduced-motion:reduce){.rv-marquee .rv-track{animation:rvx var(--rv-dur,90s) linear infinite}}
+.rv-img{overflow:hidden}
