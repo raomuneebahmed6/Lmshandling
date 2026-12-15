@@ -1,9 +1,38 @@
 (function(){
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function step(t,dir){
+    var c=t.querySelector('.rv-card');if(!c)return;
+    var w=c.getBoundingClientRect().width+16;
+    var max=t.scrollWidth-t.clientWidth;
+    if(dir>0&&t.scrollLeft>=max-4)t.scrollTo({left:0,behavior:'smooth'});
+    else if(dir<0&&t.scrollLeft<=4)t.scrollTo({left:max,behavior:'smooth'});
+    else t.scrollBy({left:dir*w,behavior:'smooth'});
+  }
   document.addEventListener('click',function(e){
     var b=e.target.closest('.rv-prev,.rv-next');
-    if(!b)return;
-    var s=b.closest('.rv-slider'),t=s&&s.querySelector('.rv-track');
-    if(!t)return;
-    t.scrollBy({left:(b.classList.contains('rv-next')?1:-1)*Math.max(280,t.clientWidth*0.8),behavior:'smooth'});
+    if(b){var s=b.closest('.rv-slider'),t=s&&s.querySelector('.rv-track');if(t){step(t,b.classList.contains('rv-next')?1:-1);s._pause=Date.now()+9000;}return;}
+    var im=e.target.closest('.rv-img');
+    if(im&&!im.closest('.rv-lb')){
+      var lb=document.createElement('div');lb.className='rv-lb';
+      var c=im.cloneNode(false);c.style.aspectRatio=im.style.aspectRatio;lb.appendChild(c);
+      lb.addEventListener('click',function(){lb.remove();});
+      document.body.appendChild(lb);
+    }
+  });
+  document.addEventListener('contextmenu',function(e){if(e.target.closest('.rv-img,.rv-lb'))e.preventDefault();});
+  document.addEventListener('dragstart',function(e){if(e.target.closest('.rv-img'))e.preventDefault();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){var l=document.querySelector('.rv-lb');if(l)l.remove();}});
+  if(reduce)return;
+  document.querySelectorAll('.rv-slider').forEach(function(s){
+    var t=s.querySelector('.rv-track');if(!t||s.closest('.rv-grid'))return;
+    var visible=true,hover=false;
+    if('IntersectionObserver' in window)new IntersectionObserver(function(en){visible=en[0].isIntersecting;}).observe(s);
+    s.addEventListener('mouseenter',function(){hover=true;});
+    s.addEventListener('mouseleave',function(){hover=false;});
+    ['touchstart','pointerdown','focusin','wheel'].forEach(function(ev){s.addEventListener(ev,function(){s._pause=Date.now()+9000;},{passive:true});});
+    setInterval(function(){
+      if(!visible||hover||document.hidden||Date.now()<(s._pause||0))return;
+      step(t,1);
+    },3200);
   });
 })();
