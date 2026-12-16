@@ -3,7 +3,7 @@
 @media (min-width:1025px){
   .deg-hero{align-items:stretch}
   .deg-hero>div:first-child{display:flex;flex-direction:column;justify-content:center}
-  .deg-stats{align-content:stretch;grid-auto-rows:1fr}
+  .deg-stats{align-content:stretch;grid-auto-rows:1fr;max-height:560px}
   .deg-stat{display:flex;flex-direction:column;justify-content:center}
   .deg-stat b{font-size:clamp(2rem,3vw,2.6rem)}
   .hero-cover-card{display:flex;flex-direction:column;justify-content:space-between}
