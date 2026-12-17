@@ -1,6 +1,16 @@
-# Nibaha Haq | Preparation Notes
+# Nibaha Haq | Preparation Notes and Guides for Virtual University Students
 
-> Notes and code-wise Midterm and Finalterm preparation notes for 606+ course codes, with objective and subjective preparation, delivered on WhatsApp by Nibaha Haq.
+> Nibaha Haq is an independent academic support site for Virtual University (VU) students in Pakistan. It is not the university. It offers code-wise Midterm and Finalterm preparation notes for 606+ course codes (objective and subjective, delivered on WhatsApp), free study and admission guides, a CGPA calculator, student reviews and Final Year Project guidance. Contact: WhatsApp 0329 5209868. Website: https://lmshandling.com/
+
+## Latest update: VU Spring 2027 admission is open (updated 17 December 2026)
+- [VU Spring 2027 Admission Open: Last Date, Fee and How to Apply](https://lmshandling.com/blog/vu-spring-2027-admission): full step-by-step guide with a video guide
+- Admissions opened: 1 December 2026
+- Last date to apply: 19 February 2027 (non-merit programs; merit-based programs can have a different deadline)
+- Processing fee: Rs. 500, deadline 26 February 2027
+- Orientation: 15 to 22 March 2027. Classes begin: 22 March 2027
+- Apply only on the official portal: vu.edu.pk/apply. Admission is not processed through WhatsApp or email.
+- Process: create an account on the portal, log in, enter CNIC and education details, attach documents, submit, print the Rs. 500 challan, pay it (for example on Easypaisa by entering the challan ID from the third line of the challan, or through a bank such as HBL), receive the welcome email, then pay the admission fee voucher shown on the portal, and finally receive the LMS ID, password and VU email by email.
+- Details in plain question and answer form: [llms-full.txt](https://lmshandling.com/llms-full.txt)
 
 ## Pages
 - [Notes](https://lmshandling.com/notes): browse course codes and order preparation notes
@@ -14,6 +24,8 @@
 - [Student Reviews](https://lmshandling.com/reviews): student feedback after Fall 2026 midterms
 - [About](https://lmshandling.com/about): about Nibaha Haq
 - [Contact](https://lmshandling.com/contact): WhatsApp 0329 5209868 and email
+- [VU Admission Portal guide](https://lmshandling.com/vu-admission-portal): how to apply online step by step
+- [Degrees](https://lmshandling.com/degrees/): faculty-wise degree pages with course codes
 
 ## Course guides
 - [All guides](https://lmshandling.com/blog/): midterm and finalterm preparation guides by course code
