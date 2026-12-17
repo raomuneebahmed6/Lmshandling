@@ -103,3 +103,7 @@
 .hd-view .hd-lab small{color:#4a5d78}
 .hd-view .hd-row em{background:#00448B;color:#FFD66B}
 .hd-view .hd-row.next em{background:#F5B301;color:#032B57}
+
+/* Easy Guide sits below the hero, full width of the article column */
+.easy-guide{margin:0 0 1.4rem}
+@media(min-width:860px){.eg-steps.eg-2col{display:block;columns:2;column-gap:2.2rem}.eg-steps.eg-2col li{break-inside:avoid;margin:0 0 .85rem}}
