@@ -924,6 +924,7 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
 @media (max-width:900px){html body #achievements .cgpa-highlight,html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){html body #achievements .cgpa-highlight,html body #achievements-2026 .cgpa-highlight{grid-template-columns:minmax(0,1fr)}}
 </style>
+<link rel="stylesheet" href="/assets/home-start.css?v=1">
 </head>
 <body>
 
@@ -1002,6 +1003,93 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
   </div>
   <div class="scroll-hint" aria-hidden="true">Scroll</div>
 </section>
+
+<!-- ================= STUDENT START ================= -->
+<section class="section student-start" id="start" aria-label="Start here">
+  <div class="ss-wrap">
+    <div class="ss-banner" role="status">
+      <p id="ssBannerText"><strong>Spring 2027 admissions are open.</strong> Last date to apply: <span data-d="last_date">19 February 2027</span> (non-merit programs).</p>
+      <div class="ss-btns">
+        <a class="ss-btn gold" href="/blog/vu-spring-2027-admission">How to apply</a>
+        <button class="ss-btn ghost" type="button" data-ics>Add deadlines to calendar</button>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="ss-h">What do you need today?</h2>
+      <p class="ss-sub">Aaj aap ko kya chahiye? Ek tile chunein.</p>
+      <div class="ss-tiles">
+        <a class="ss-tile" href="/blog/vu-spring-2027-admission"><i aria-hidden="true">&#127891;</i><b>New admission</b><span>Naya admission kaise lein</span></a>
+        <a class="ss-tile" href="/notes"><i aria-hidden="true">&#128221;</i><b>Mid / Final preparation</b><span>Notes aur taiyari</span></a>
+        <a class="ss-tile" href="/cgpa-calculator"><i aria-hidden="true">&#129518;</i><b>CGPA calculator</b><span>CGPA nikalein</span></a>
+        <a class="ss-tile" href="/services/lms-guidance"><i aria-hidden="true">&#128161;</i><b>LMS or login help</b><span>LMS aur login ki rahnumai</span></a>
+        <a class="ss-tile" href="/services/final-year-project"><i aria-hidden="true">&#128214;</i><b>Final year project</b><span>Topic, proposal aur viva</span></a>
+      </div>
+    </div>
+
+    <div class="ss-two">
+      <div class="ss-card">
+        <h2 class="ss-h">Find your course</h2>
+        <p class="ss-sub">Course code likhein, jaise CS201 ya MGT101.</p>
+        <label class="ss-field"><span aria-hidden="true">&#128269;</span><input id="ssCode" type="search" inputmode="text" autocomplete="off" placeholder="Type a course code or name" aria-label="Search your course code"></label>
+        <div class="ss-res" id="ssResults" aria-live="polite"></div>
+      </div>
+      <div class="ss-card">
+        <h2 class="ss-h">Having a problem?</h2>
+        <p class="ss-sub">Masla chunein, seedha guide khul jayegi.</p>
+        <div class="ss-chips">
+          <a class="ss-chip" href="/blog/vulms-login-guide">Can't log in</a>
+          <a class="ss-chip" href="/blog/vu-failed-subject-guide">Failed a subject</a>
+          <a class="ss-chip" href="/blog/vu-summer-semester-deadline-extension-2026">Missed a deadline</a>
+          <a class="ss-chip" href="/blog/vu-result-guide">Result not showing</a>
+          <a class="ss-chip" href="/blog/vu-datesheet-guide">Datesheet</a>
+          <a class="ss-chip" href="/blog/vu-semester-freeze-guide">Semester freeze</a>
+          <a class="ss-chip" href="/blog/vu-handouts-guide">Handouts</a>
+          <a class="ss-chip" href="/blog/vu-gdb-graded-discussion-board-guide">GDB help</a>
+          <a class="ss-chip" href="/blog/vu-attendance-guide">Attendance</a>
+          <a class="ss-chip" href="/blog/vu-fee-structure-guide">Fee structure</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="ss-two">
+      <div class="ss-card">
+        <h2 class="ss-h">Admission step by step</h2>
+        <p class="ss-sub">Video guide: admission portal par account se voucher tak.</p>
+        <div class="ss-video"><iframe src="https://www.youtube-nocookie.com/embed/LLj49VarUyI" title="VU admission step by step video guide" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      </div>
+      <div class="ss-card">
+        <h2 class="ss-h">Quick CGPA check</h2>
+        <p class="ss-sub">Is semester ke baad CGPA kitna hoga? Andaza lagayein.</p>
+        <form class="ss-calc" id="ssCalc" novalidate>
+          <label>Current CGPA<input name="cg" type="number" step="0.01" min="0" max="4" inputmode="decimal" placeholder="e.g. 3.10"></label>
+          <label>Credit hours done<input name="ch" type="number" step="1" min="0" inputmode="numeric" placeholder="e.g. 45"></label>
+          <label>This semester GPA<input name="sg" type="number" step="0.01" min="0" max="4" inputmode="decimal" placeholder="e.g. 3.50"></label>
+          <label>This semester credit hours<input name="sh" type="number" step="1" min="1" inputmode="numeric" placeholder="e.g. 12"></label>
+          <button class="ss-btn gold full" type="submit">Calculate</button>
+        </form>
+        <p class="ss-out" id="ssCalcOut" aria-live="polite"></p>
+        <p class="ss-tip">Ye sirf andaza hai. Poora calculator: <a href="/cgpa-calculator">CGPA calculator</a>.</p>
+      </div>
+    </div>
+
+    <div class="ss-card">
+      <div class="ss-row">
+        <a class="ss-btn gold" href="https://whatsapp.com/channel/0029VaueKNN96H4Iavuh3Y3f" target="_blank" rel="noopener">Join our WhatsApp channel</a>
+        <button class="ss-btn soft" type="button" id="ssInstall" hidden>Install this site on your phone</button>
+        <span class="ss-sub" style="margin:0">Dates aur updates ki alerts ke liye channel join karein.</span>
+      </div>
+      <p class="ss-tip" id="ssInstallTip" hidden>iPhone par Share dabayein, phir "Add to Home Screen". Android par browser menu mein "Install app" ya "Add to Home screen".</p>
+    </div>
+  </div>
+</section>
+<nav class="ss-bar" id="ssBar" aria-label="Quick links">
+  <a href="/notes"><i aria-hidden="true">&#128221;</i>Notes</a>
+  <a href="/blog/vu-spring-2027-admission"><i aria-hidden="true">&#127891;</i>Admission</a>
+  <a href="/cgpa-calculator"><i aria-hidden="true">&#129518;</i>CGPA</a>
+  <a data-whatsapp="Hello Nibaha Haq, I need help." href="https://wa.me/923295209868" target="_blank" rel="noopener"><i aria-hidden="true">&#128172;</i>WhatsApp</a>
+</nav>
+
 
 <!-- ================= MARQUEE ================= -->
 <div class="marquee" title="Tap a code for options">
@@ -1607,6 +1695,7 @@ safe("footer-year", () => {
 });
 </script>
 <script src="/assets/chat-widget.js?v=3" defer></script>
+<script src="/assets/home-start.js?v=2" defer></script>
 <script id="home-tabs">
 (function(){
   var ids=["reviews","finals-reviews","achievements","achievements-2026"],labels=["WhatsApp reviews","Finals 2026 reviews","CGPA results","Spring 2026 results"];

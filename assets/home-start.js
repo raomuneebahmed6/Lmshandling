@@ -1,0 +1,58 @@
+(function(){
+  var D=null,CI=null;
+  function $(s,r){return (r||document).querySelector(s)}
+  function $$(s,r){return [].slice.call((r||document).querySelectorAll(s))}
+  function fmt(iso){var d=new Date(iso+'T00:00:00');return d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}
+  function left(iso){var t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(iso+'T00:00:00')-t)/86400000)}
+  function wa(code){return 'https://wa.me/923295209868?text='+encodeURIComponent('Hello Nibaha Haq, I need Midterm and Finalterm preparation notes for '+code+'.')}
+  function banner(){
+    var b=$('#ssBannerText');if(!b||!D)return;var a=D.admission,n=left(a.last_date),o=left(a.opens);
+    var strong=document.createElement('strong'),txt;b.textContent='';
+    if(o>0){strong.textContent=a.term+' admissions open on '+fmt(a.opens);b.appendChild(strong);return}
+    if(n>0){strong.textContent=a.term+' admissions are open.';b.appendChild(strong);b.appendChild(document.createTextNode(' Last date to apply: '+fmt(a.last_date)+' ('+a.applies_to+').'));var c=document.createElement('span');c.className='ss-count';c.textContent=n+(n===1?' day left':' days left');b.appendChild(c)}
+    else if(n===0){strong.textContent='Last day today.';b.appendChild(strong);b.appendChild(document.createTextNode(' '+a.term+' admission closes today ('+fmt(a.last_date)+') for '+a.applies_to+'.'))}
+    else{strong.textContent=a.term+' admission date has passed.';b.appendChild(strong);b.appendChild(document.createTextNode(' The last date was '+fmt(a.last_date)+'. Check '+a.portal+' for merit-based or extended dates.'))}
+  }
+  function fill(){if(!D)return;$$('[data-d]').forEach(function(e){var v=D.admission[e.getAttribute('data-d')];if(v)e.textContent=fmt(v)})}
+  function ymd(iso){return iso.replace(/-/g,'')}
+  function nextDay(iso){var d=new Date(iso+'T00:00:00');d.setDate(d.getDate()+1);var m=('0'+(d.getMonth()+1)).slice(-2),dd=('0'+d.getDate()).slice(-2);return d.getFullYear()+m+dd}
+  function ics(){
+    if(!D)return;var a=D.admission,now=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
+    var ev=[[a.last_date,a.term+' admission: last date to apply','Apply on '+a.portal+' before the deadline ('+a.applies_to+'). Guide: https://lmshandling.com'+a.guide],[a.fee_deadline,a.term+' admission: Rs. '+a.processing_fee+' processing fee deadline','Pay the processing fee challan (for example on Easypaisa). Guide: https://lmshandling.com'+a.guide]];
+    var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Nibaha Haq//Admission//EN','CALSCALE:GREGORIAN'];
+    ev.forEach(function(e,i){L.push('BEGIN:VEVENT','UID:nh-adm-'+i+'-'+ymd(e[0])+'@lmshandling.com','DTSTAMP:'+now,'DTSTART;VALUE=DATE:'+ymd(e[0]),'DTEND;VALUE=DATE:'+nextDay(e[0]),'SUMMARY:'+e[1],'DESCRIPTION:'+e[2].replace(/,/g,'\\,'),'BEGIN:VALARM','TRIGGER:-P2D','ACTION:DISPLAY','DESCRIPTION:Reminder: '+e[1],'END:VALARM','END:VEVENT')});
+    L.push('END:VCALENDAR');var blob=new Blob([L.join('\r\n')],{type:'text/calendar;charset=utf-8'});var u=URL.createObjectURL(blob),x=document.createElement('a');x.href=u;x.download='vu-admission-deadlines.ics';document.body.appendChild(x);x.click();setTimeout(function(){URL.revokeObjectURL(u);x.remove()},500)}
+  function finder(){
+    var inp=$('#ssCode'),out=$('#ssResults');if(!inp||!out)return;
+    function load(cb){if(CI)return cb();fetch('/assets/course-index.json?v=1').then(function(r){return r.json()}).then(function(j){CI=j;cb()}).catch(function(){})}
+    function render(){
+      var q=inp.value.trim().toLowerCase().replace(/\s+/g,'');out.textContent='';if(q.length<2)return;
+      var hasD=/\d/.test(q);var m=CI.filter(function(e){return e.c.toLowerCase().indexOf(q)===0||(!hasD&&e.n.toLowerCase().replace(/\s+/g,'').indexOf(q)>-1)}).slice(0,6);
+      if(!m.length){var p=document.createElement('p');p.className='ss-none';p.textContent='No match found. Message us on WhatsApp with your course code and we will check.';out.appendChild(p);return}
+      m.forEach(function(e){var r=document.createElement('div');r.className='r';var b=document.createElement('b');b.textContent=e.c;var s=document.createElement('span');s.textContent=e.n;r.appendChild(b);r.appendChild(s);
+        if(e.p){var g=document.createElement('a');g.href='/blog/'+e.p;g.textContent='Read guide';r.appendChild(g)}
+        var w=document.createElement('a');w.href=wa(e.c);w.target='_blank';w.rel='noopener';w.textContent='Get notes on WhatsApp';r.appendChild(w);out.appendChild(r)})}
+    inp.addEventListener('focus',function(){load(function(){})});
+    inp.addEventListener('input',function(){load(render)})}
+  function calc(){
+    var f=$('#ssCalc');if(!f)return;
+    f.addEventListener('submit',function(e){e.preventDefault();
+      var a=parseFloat(f.cg.value),b=parseFloat(f.ch.value),c=parseFloat(f.sg.value),d=parseFloat(f.sh.value),o=$('#ssCalcOut');
+      if([a,b,c,d].some(isNaN)||a<0||a>4||c<0||c>4||b<0||d<=0){o.textContent='Please enter valid numbers: CGPA and GPA between 0 and 4, credit hours above 0.';return}
+      var r=(a*b+c*d)/(b+d);o.textContent='Your new CGPA would be about '+r.toFixed(2)+' (estimate).'})}
+  function install(){
+    var btn=$('#ssInstall'),tip=$('#ssInstallTip'),dp=null;if(!btn)return;
+    window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;btn.hidden=false});
+    var ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!window.navigator.standalone;
+    if(ios){btn.hidden=false}
+    btn.addEventListener('click',function(){if(dp){dp.prompt();dp=null;btn.hidden=true}else if(tip){tip.hidden=false}})}
+  function checklist(){
+    var boxes=$$('.ss-check input');if(!boxes.length)return;var K='nh-adm-checklist',s={};
+    try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+    boxes.forEach(function(b){var k=b.getAttribute('data-k');b.checked=!!s[k];b.addEventListener('change',function(){s[k]=b.checked;try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}})})}
+  function init(){banner();fill();finder();calc();install();checklist();
+    $$('[data-ics]').forEach(function(b){b.addEventListener('click',ics)});
+    if($('#ssBar'))document.body.classList.add('has-ss-bar')}
+  fetch('/assets/site-dates.json?v=1').then(function(r){return r.json()}).then(function(j){D=j}).catch(function(){}).then(function(){
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()});
+})();

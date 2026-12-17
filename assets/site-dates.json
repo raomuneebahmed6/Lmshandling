@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-17",
+  "admission": {
+    "term": "Spring 2027",
+    "opens": "2026-12-01",
+    "last_date": "2027-02-19",
+    "fee_deadline": "2027-02-26",
+    "orientation_start": "2027-03-15",
+    "orientation_end": "2027-03-22",
+    "classes_start": "2027-03-22",
+    "processing_fee": 500,
+    "applies_to": "non-merit programs",
+    "portal": "vu.edu.pk/apply",
+    "guide": "/blog/vu-spring-2027-admission"
+  }
+}
