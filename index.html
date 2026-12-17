@@ -924,7 +924,7 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
 @media (max-width:900px){html body #achievements .cgpa-highlight,html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){html body #achievements .cgpa-highlight,html body #achievements-2026 .cgpa-highlight{grid-template-columns:minmax(0,1fr)}}
 </style>
-<link rel="stylesheet" href="/assets/home-start.css?v=1">
+<link rel="stylesheet" href="/assets/home-start.css?v=2">
 <style id="hero-anim">
 /* hero: layout and motion */
 .hero-chip{display:inline-flex;align-items:center;gap:.5rem;margin:0 0 .9rem;padding:.38rem .85rem;border-radius:999px;background:rgba(245,179,1,.16);border:1px solid rgba(245,179,1,.55);color:#FFE29A;font-weight:700;font-size:.82rem;text-decoration:none}
@@ -962,6 +962,44 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
 @keyframes heroInR{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
 </style>
 <style id="adm-nav">/* Admissions dropdown (desktop: hover/focus; mobile: items shown directly) */.nav-item::after{content:"";position:absolute;left:-.6rem;right:-.6rem;top:100%;height:1.1rem}.nav-caret{font-size:.7em;margin-left:.1rem}.dropdown{min-width:250px}.dropdown a.dd-apply{color:var(--teal,#00448B);font-weight:700;border-top:1px solid var(--line,#dbe4ef);margin-top:.2rem;border-radius:0 0 8px 8px}@media (max-width:1024px){.nav-caret{display:none}.nav-item::after{display:none}}@media (min-width:1025px) and (max-width:1320px){html body .main-nav{font-size:.8rem;gap:.55rem}}@media (min-width:1025px) and (max-width:1110px){html body .main-nav{gap:.3rem}}</style>
+<style id="hero-v2">
+.hero-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .9rem}
+.hero-chips .hero-chip{margin:0}
+.hero-chip.exam::before{background:#7CE0A5;box-shadow:none}
+.hero-chip.exam{background:rgba(124,224,165,.14);border-color:rgba(124,224,165,.5);color:#C9F5DA}
+.hero-stage{align-items:start!important}.hs-search{position:relative;margin:.2rem 0 .8rem;max-width:580px;z-index:6}
+.hs-field{display:flex;align-items:center;gap:.6rem;background:#fff;border-radius:16px;padding:.15rem 1rem;border:2px solid transparent;box-shadow:0 16px 34px -14px rgba(0,0,0,.55)}
+.hs-field:focus-within{border-color:#F5B301}
+.hs-field span{font-size:1.1rem}
+.hs-field input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:1.05rem;font-weight:600;color:#032B57;padding:.95rem 0}
+.hs-field input::placeholder{color:#6b7d95;font-weight:500}
+.hs-res{display:none;background:#fff;border-radius:14px;padding:.5rem;margin:.55rem 0 0;box-shadow:0 14px 30px -14px rgba(0,0,0,.55);max-height:min(46vh,300px);overflow:auto;gap:.4rem}
+.hs-res:not(:empty){display:grid}
+.hs-res .ss-none{margin:.3rem .4rem;color:#032B57;font-size:.92rem;line-height:1.5}
+.hs-pop{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:0 0 1.1rem;color:#C9D8EC;font-size:.88rem}
+.hs-pop a{padding:.22rem .7rem;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;font-weight:700;font-size:.8rem;text-decoration:none;animation:none!important}
+.hs-pop a:hover{background:rgba(245,179,1,.3);border-color:#F5B301}
+.hero .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem}.hero .hero-actions .btn{padding:.8rem 1.1rem;font-size:.95rem}
+.hd-card{padding:1.5rem!important;display:flex;flex-direction:column;gap:.55rem}
+.hd-card h2{margin:0 0 .2rem!important}.hd-card .banner-pill{align-self:flex-start;display:inline-block}
+.hd-rows{display:grid;gap:.55rem}
+.hd-row{display:flex;align-items:center;gap:.8rem;padding:.6rem .7rem;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;transition:background .2s,transform .2s}
+.hd-row:hover{background:rgba(255,255,255,.16);transform:translateX(3px)}
+.hd-row.next{border-color:#F5B301;background:rgba(245,179,1,.14)}
+.hd-date{flex:0 0 3rem;text-align:center;line-height:1}
+.hd-date b{display:block;font-size:1.45rem;color:#FFD66B}
+.hd-date i{font-style:normal;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:#C9D8EC}
+.hd-lab{flex:1;min-width:0;font-weight:700;font-size:.95rem}
+.hd-lab small{display:block;font-weight:500;font-size:.78rem;color:#C9D8EC;margin-top:.1rem}
+.hd-row em{font-style:normal;font-weight:700;font-size:.76rem;color:#032B57;background:#FFD66B;border-radius:999px;padding:.2rem .6rem;white-space:nowrap}
+.hd-note{font-size:.78rem!important;margin:.3rem 0 0!important;color:#C9D8EC!important}
+.hd-more{font-weight:700;font-size:.9rem;color:#FFD66B;text-decoration:none}
+.hd-more:hover{text-decoration:underline}
+.hd-stats{margin-top:.5rem}
+.hd-stats strong{font-size:1rem!important}
+@media (max-width:860px){html body .hero .hero-banner-card.hd-card{display:flex!important}.hd-row em{font-size:.72rem}}
+@media (max-width:520px){.hero .hero-actions .btn{flex:1 1 100%;justify-content:center;text-align:center}.hs-field input{font-size:1rem}}
+</style>
 </head>
 <body>
 
@@ -1011,45 +1049,52 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
     <div class="float-icon f3" data-parallax="0.18" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m14.5 5 4.5 4.5L8.5 20H4v-4.5L14.5 5Zm2.5-2.5 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
   </div>
   <div class="hero-stage">
-  <div class="hero-copy">
-    <a class="hero-chip" id="heroChip" href="/blog/vu-spring-2027-admission" hidden></a>
-    <p class="kicker reveal in">Nibaha Haq · Preparation Notes</p>
-    <h1 class="hero-title reveal in"><span class="hl">VU Midterm</span> &amp; Finalterm Preparation Notes</h1>
-    <p class="hero-type" aria-hidden="true">Notes for <b id="heroType" data-words="CS201,MGT101,ENG101,CS101,PSY101,STA301,CS301,ECO401">CS201</b><i class="caret"></i></p>
-    <p class="hero-text reveal in">Code-wise Midterm and Finalterm preparation notes and ready notes for 606+ VU course codes, with objective and subjective preparation arranged for quick, focused revision.</p>
-    <div class="hero-quick-services reveal" data-delay="2">
-      <a href="/notes"><b>01</b><strong>Ready Notes</strong><span>Study notes by course code</span></a>
-      <a href="/services/midterm-files"><b>02</b><strong>Midterm Notes</strong><span>Objective + Subjective notes</span></a>
-      <a href="/services/finalterm-files"><b>03</b><strong>Finalterm Notes</strong><span>4 CGPA preparation notes</span></a>
-      <a href="/services/final-year-project"><b>04</b><strong>Final Year Project</strong><span>Topic, proposal &amp; viva help</span></a>
-    </div>
-    <div class="hero-actions reveal" data-delay="3">
-      <a class="btn primary" data-whatsapp="Hello Nibaha Haq, I need preparation notes." target="_blank" rel="noopener" href="https://wa.me/923295209868?text=Hello%20Nibaha%20Haq%2C%20I%20need%20exam%20files.">Contact on WhatsApp</a>
-      <a class="btn soft" href="/services/">Explore Preparation Notes</a>
-    </div>
-  </div>
+ <div class="hero-copy">
+ <div class="hero-chips">
+ <a class="hero-chip" id="heroChip" href="/admissions/" hidden></a>
+ <a class="hero-chip exam" id="heroChip2" href="/services/finalterm-files" hidden></a>
+ </div>
+ <p class="kicker reveal in">Nibaha Haq · Preparation Notes</p>
+ <h1 class="hero-title reveal in"><span class="hl">VU Midterm</span> &amp; Finalterm Preparation Notes</h1>
+ <p class="hero-text reveal in">Code-wise Midterm and Finalterm preparation notes for 600+ VU courses, with objective, subjective and easy concepts for quick, focused revision.</p>
+ <div class="hs-search reveal in">
+ <label class="hs-field"><span aria-hidden="true">&#128269;</span><input id="ssCode" type="search" inputmode="text" autocomplete="off" placeholder="Course code, e.g. CS201" aria-label="Search your course code"></label>
+ <div class="ss-res hs-res" id="ssResults" aria-live="polite"></div>
+ </div>
+ <p class="hs-pop reveal in"><span>Popular:</span>
+ <a href="/blog/cs201-introduction-to-programming-notes">CS201</a>
+ <a href="/blog/mgt101-financial-accounting-notes">MGT101</a>
+ <a href="/blog/eng101-english-comprehension-notes">ENG101</a>
+ <a href="/blog/cs101-introduction-to-computing-notes">CS101</a>
+ <a href="/blog/psy101-introduction-to-psychology-notes">PSY101</a>
+ <a href="/blog/sta301-statistics-and-probability-notes">STA301</a>
+ </p>
+ <div class="hero-actions reveal in">
+ <a class="btn primary" data-whatsapp="Hello Nibaha Haq, I need preparation notes." target="_blank" rel="noopener" href="https://wa.me/923295209868?text=Hello%20Nibaha%20Haq%2C%20I%20need%20preparation%20notes.">Get notes</a>
+ <a class="btn soft" href="/admissions/">Admission 2027</a>
+ <a class="btn soft" href="/cgpa-calculator">CGPA Calculator</a>
+ </div>
+ </div>
 
-  <div class="hero-banner-card reveal" data-delay="2">
-    <div class="banner-logo-wrap"><img loading="lazy" decoding="async" src="/assets/logo.webp?v=4" alt="Nibaha Haq logo" width="66" height="66"></div>
-    <span class="banner-pill">Preparation Notes</span>
-    <h2>One place for preparation notes.</h2>
-    <p>Select your course code and get subject-wise Midterm and Finalterm notes.</p>
-    <div class="code-chips" aria-label="Popular course codes">
-      <a href="/blog/cs201-introduction-to-programming-notes">CS201</a>
-      <a href="/blog/mgt101-financial-accounting-notes">MGT101</a>
-      <a href="/blog/eng101-english-comprehension-notes">ENG101</a>
-      <a href="/blog/cs101-introduction-to-computing-notes">CS101</a>
-      <a href="/blog/psy101-introduction-to-psychology-notes">PSY101</a>
-      <a href="/blog/sta301-statistics-and-probability-notes">STA301</a>
-    </div>
-    <div class="banner-stats" id="stats">
-      <div><strong data-count="3">0</strong><span>Years</span></div>
-      <div><strong data-count="200">0</strong><span>Students</span></div>
-      <div><strong data-count="606">0</strong><span>Codes</span></div>
-    </div>
-  </div>
-  </div>
-  <div class="scroll-hint" aria-hidden="true">Scroll</div>
+ <div class="hero-banner-card hd-card reveal in" data-delay="2">
+ <span class="banner-pill">Coming up</span>
+ <h2>Key dates</h2>
+ <div class="hd-rows" id="hdRows">
+ <a class="hd-row next" href="/blog/vu-fall-2026-semester-calendar"><span class="hd-date"><b>25</b><i>Jan</i></span><span class="hd-lab">Final-term exams<small>Mon, 25 January 2027</small></span></a>
+ <a class="hd-row" href="/blog/vu-spring-2027-admission"><span class="hd-date"><b>19</b><i>Feb</i></span><span class="hd-lab">Admission last date<small>Non-merit programs</small></span></a>
+ <a class="hd-row" href="/blog/vu-fall-2026-semester-calendar"><span class="hd-date"><b>25</b><i>Feb</i></span><span class="hd-lab">Final-term result<small>Thu, 25 February 2027</small></span></a>
+ <a class="hd-row" href="/blog/vu-spring-2027-admission"><span class="hd-date"><b>26</b><i>Feb</i></span><span class="hd-lab">Admission fee deadline<small>Rs. 500 processing fee</small></span></a>
+ </div>
+ <p class="hd-note">Dates follow the official academic calendar. The university can revise them.</p>
+ <a class="hd-more" href="/blog/vu-fall-2026-semester-calendar">Full academic calendar &rarr;</a>
+ <div class="banner-stats hd-stats">
+ <div><strong>600+</strong><span>Course codes</span></div>
+ <div><strong>Mid + Final</strong><span>Notes per code</span></div>
+ <div><strong>Obj + Subj</strong><span>Preparation</span></div>
+ </div>
+ </div>
+ </div>
+ <div class="scroll-hint" aria-hidden="true">Scroll</div>
 </section>
 
 <!-- ================= STUDENT START ================= -->
@@ -1075,13 +1120,7 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
       </div>
     </div>
 
-    <div class="ss-two">
-      <div class="ss-card">
-        <h2 class="ss-h">Find your course</h2>
-        <p class="ss-sub">Course code likhein, jaise CS201 ya MGT101.</p>
-        <label class="ss-field"><span aria-hidden="true">&#128269;</span><input id="ssCode" type="search" inputmode="text" autocomplete="off" placeholder="Type a course code or name" aria-label="Search your course code"></label>
-        <div class="ss-res" id="ssResults" aria-live="polite"></div>
-      </div>
+    <div class="ss-two ss-one">
       <div class="ss-card">
         <h2 class="ss-h">Having a problem?</h2>
         <p class="ss-sub">Masla chunein, seedha guide khul jayegi.</p>
@@ -1743,7 +1782,7 @@ safe("footer-year", () => {
 });
 </script>
 <script src="/assets/chat-widget.js?v=3" defer></script>
-<script src="/assets/home-start.js?v=3" defer></script>
+<script src="/assets/home-start.js?v=4" defer></script>
 <script id="home-tabs">
 (function(){
   var ids=["reviews","finals-reviews","achievements","achievements-2026"],labels=["WhatsApp reviews","Finals 2026 reviews","CGPA results","Spring 2026 results"];

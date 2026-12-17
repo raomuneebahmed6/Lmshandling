@@ -61,3 +61,5 @@
   body.has-ss-bar #nh-chat-panel{bottom:5rem!important}
 }
 @media (max-width:480px){.ss-calc{grid-template-columns:1fr}}
+
+.ss-two.ss-one{grid-template-columns:1fr}

@@ -33,7 +33,8 @@
         if(e.p){var g=document.createElement('a');g.href='/blog/'+e.p;g.textContent='Read guide';r.appendChild(g)}
         var w=document.createElement('a');w.href=wa(e.c);w.target='_blank';w.rel='noopener';w.textContent='Get notes on WhatsApp';r.appendChild(w);out.appendChild(r)})}
     inp.addEventListener('focus',function(){load(function(){})});
-    inp.addEventListener('input',function(){load(render)})}
+    inp.addEventListener('input',function(){load(render)});
+    inp.addEventListener('keydown',function(e){if(e.key==='Enter'){var f=out.querySelector('a');if(f){e.preventDefault();f.click()}}})}
   function calc(){
     var f=$('#ssCalc');if(!f)return;
     f.addEventListener('submit',function(e){e.preventDefault();
@@ -50,9 +51,34 @@
     var boxes=$$('.ss-check input');if(!boxes.length)return;var K='nh-adm-checklist',s={};
     try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
     boxes.forEach(function(b){var k=b.getAttribute('data-k');b.checked=!!s[k];b.addEventListener('change',function(){s[k]=b.checked;try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}})})}
+  function dayText(n){return n<=0?'Today':n===1?'1 day left':n+' days left'}
   function heroChip(){
-    var c=$('#heroChip');if(!c||!D)return;var n=left(D.admission.last_date);
-    if(n>0){c.textContent=D.admission.term+' admission: '+n+(n===1?' day left':' days left');c.hidden=false}}
+    if(!D)return;var c=$('#heroChip'),n=left(D.admission.last_date);
+    if(c&&n>0){c.textContent=D.admission.term+' admission: '+n+(n===1?' day left':' days left');c.hidden=false}
+    var c2=$('#heroChip2'),F=D.fall2026||{},best=null;
+    [[F.midterm_exam,'Mid-term exams','/services/midterm-files'],[F.finalterm_exam,'Final-term exams','/services/finalterm-files']].forEach(function(x){
+      if(!x[0])return;var d=left(x[0]);if(d>=0&&d<=45&&(!best||d<best.d))best={d:d,l:x[1],h:x[2]}});
+    if(c2&&best){c2.textContent=best.l+': '+dayText(best.d);c2.href=best.h;c2.hidden=false}}
+  function heroDates(){
+    var box=$('#hdRows');if(!box||!D)return;var A=D.admission||{},F=D.fall2026||{};
+    var L=[[F.midterm_exam,'Mid-term exams','','/blog/vu-fall-2026-semester-calendar'],
+      [F.finalterm_exam,'Final-term exams','','/blog/vu-fall-2026-semester-calendar'],
+      [A.last_date,'Admission last date','Non-merit programs','/blog/vu-spring-2027-admission'],
+      [F.finalterm_result,'Final-term result','','/blog/vu-fall-2026-semester-calendar'],
+      [A.fee_deadline,'Admission fee deadline','Rs. '+(A.processing_fee||500)+' processing fee','/blog/vu-spring-2027-admission'],
+      [A.classes_start,(A.term||'Next semester')+' classes begin','','/blog/vu-spring-2027-admission']]
+      .filter(function(x){return x[0]&&left(x[0])>=0}).sort(function(a,b){return a[0]<b[0]?-1:1}).slice(0,4);
+    if(!L.length)return;box.textContent='';
+    L.forEach(function(x,i){var d=new Date(x[0]+'T00:00:00'),n=left(x[0]);
+      var a=document.createElement('a');a.className='hd-row'+(i===0?' next':'');a.href=x[3];
+      var dt=document.createElement('span');dt.className='hd-date';var b=document.createElement('b');b.textContent=d.getDate();var m=document.createElement('i');m.textContent=d.toLocaleDateString('en-GB',{month:'short'});dt.appendChild(b);dt.appendChild(m);
+      var lb=document.createElement('span');lb.className='hd-lab';lb.appendChild(document.createTextNode(x[1]));var sm=document.createElement('small');sm.textContent=x[2]||d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',year:'numeric'});lb.appendChild(sm);
+      var em=document.createElement('em');em.textContent=dayText(n);
+      a.appendChild(dt);a.appendChild(lb);a.appendChild(em);box.appendChild(a)})}
+  function heroPh(){
+    var inp=$('#ssCode');if(!inp)return;if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var w=['CS201','MGT101','ENG101','PSY101','STA301','CS301','ECO401'],i=0;
+    setInterval(function(){if(document.activeElement===inp||inp.value)return;i=(i+1)%w.length;inp.placeholder='Course code, e.g. '+w[i]},2600)}
   function heroType(){
     var el=$('#heroType');if(!el)return;var w=(el.getAttribute('data-words')||'').split(',').filter(Boolean);if(w.length<2)return;
     if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
@@ -62,7 +88,7 @@
       else{var nx=w[i];k++;el.textContent=nx.slice(0,k);if(k>=nx.length){del=true;t=1700}else t=95}
       setTimeout(tick,t)}
     setTimeout(tick,1800)}
-  function init(){banner();fill();heroChip();heroType();finder();calc();install();checklist();
+  function init(){banner();fill();heroChip();heroDates();heroPh();finder();calc();install();checklist();
     $$('[data-ics]').forEach(function(b){b.addEventListener('click',ics)});
     if($('#ssBar'))document.body.classList.add('has-ss-bar')}
   fetch('/assets/site-dates.json?v=1').then(function(r){return r.json()}).then(function(j){D=j}).catch(function(){}).then(function(){
