@@ -28,7 +28,7 @@ Scanned CNIC (or B-Form), a recent photograph, previous education details with m
 5. Click print to open the Rs. 500 processing fee challan.
 6. Pay the challan on Easypaisa or through a bank such as HBL.
 7. After the fee is confirmed, a welcome email arrives.
-8. Wait for the second voucher, the admission fee, and pay it. In the site's students' experience this is a one-time payment of about Rs. 11,500 at admission, which does not include tuition; always pay the amount printed on your own voucher. The semester fee, which is your tuition for the credit hours you take and is paid after classes start, is usually about Rs. 12,000 to Rs. 18,000 depending on the program (BS, ADP, MS and so on).
+8. Wait for the second voucher, the admission fee, and pay it. This is usually a one-time payment of about Rs. 11,500 at admission, which does not include tuition; always pay the amount printed on your own voucher. The semester fee, which is your tuition for the credit hours you take and is paid after classes start, is usually about Rs. 12,000 to Rs. 18,000 depending on the program (BS, ADP, MS and so on).
 9. After the admission fee is verified, an email arrives with the LMS ID, password and VU email address.
 
 ## How to pay the Rs. 500 fee on Easypaisa
@@ -47,4 +47,4 @@ https://youtu.be/LLj49VarUyI
 - Can I apply through WhatsApp or email? No, only on the official portal.
 - Where can I ask for help? WhatsApp 0329 5209868.
 
-Voucher examples reported by students: BS and most programs pay Rs. 500 processing, then about Rs. 11,500 admission voucher (no tuition), then about Rs. 12,000 semester fee after classes start, depending on credit hours. Zero Semester pays Rs. 500, then Rs. 6,250, then Rs. 7,210. The semester fee is paid every semester, usually arrives about a month after classes start, and can be paid in installments. Always pay the amount printed on your own voucher.
+Typical vouchers: BS and most programs pay Rs. 500 processing, then about Rs. 11,500 admission voucher (no tuition), then about Rs. 12,000 semester fee after classes start, depending on credit hours. Zero Semester pays Rs. 500, then Rs. 6,250, then Rs. 7,210. The semester fee is paid every semester, usually arrives about a month after classes start, and can be paid in installments. Always pay the amount printed on your own voucher.
