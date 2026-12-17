@@ -925,6 +925,42 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
 @media (max-width:560px){html body #achievements .cgpa-highlight,html body #achievements-2026 .cgpa-highlight{grid-template-columns:minmax(0,1fr)}}
 </style>
 <link rel="stylesheet" href="/assets/home-start.css?v=1">
+<style id="hero-anim">
+/* hero: layout and motion */
+.hero-chip{display:inline-flex;align-items:center;gap:.5rem;margin:0 0 .9rem;padding:.38rem .85rem;border-radius:999px;background:rgba(245,179,1,.16);border:1px solid rgba(245,179,1,.55);color:#FFE29A;font-weight:700;font-size:.82rem;text-decoration:none}
+.hero-chip[hidden]{display:none}
+.hero-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:#F5B301;box-shadow:0 0 0 0 rgba(245,179,1,.7)}
+.hero-chip:hover{background:rgba(245,179,1,.28)}
+.hero-type{margin:.1rem 0 -.2rem;font-size:1.05rem;font-weight:600;color:#CFE0F5;min-height:1.6em}
+.hero-type b{color:#FFD86B;font-weight:800;letter-spacing:.02em}
+.hero-type .caret{display:inline-block;width:2px;height:1.05em;margin-left:3px;background:#FFD86B;vertical-align:-.15em}
+.code-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 0}
+.code-chips a{display:inline-block;padding:.38rem .8rem;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:700;font-size:.82rem;letter-spacing:.03em;text-decoration:none;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.code-chips a:hover{background:#FFD86B;color:#032B57;border-color:#FFD86B;transform:translateY(-3px)}
+.hero .hero-quick-services a b{transition:transform .3s}
+.hero .hero-quick-services a:hover b{transform:scale(1.25)}
+.hero .hero-quick-services a:hover{box-shadow:0 12px 26px -14px rgba(255,216,107,.55)}
+@media (min-width:1025px){
+  .hero .hero-banner-card{justify-content:center;gap:.1rem}
+  .hero .hero-banner-card .banner-stats{margin-top:1.3rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero-type .caret{animation:caretBlink 1s steps(1) infinite}
+  .hero-chip::before{animation:chipPulse 2s ease-out infinite}
+  .code-chips a{animation:chipFloat 4.2s ease-in-out infinite alternate}
+  .code-chips a:nth-child(2){animation-delay:-.7s}.code-chips a:nth-child(3){animation-delay:-1.4s}.code-chips a:nth-child(4){animation-delay:-2.1s}.code-chips a:nth-child(5){animation-delay:-2.8s}.code-chips a:nth-child(6){animation-delay:-3.5s}
+  .code-chips a:hover{animation-play-state:paused}
+  .hero .btn.primary::before{animation:shine 3.8s ease-in-out 1.6s infinite}
+  .hero .hero-copy>*{animation:heroIn .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero .hero-copy>*:nth-child(2){animation-delay:.07s}.hero .hero-copy>*:nth-child(3){animation-delay:.14s}.hero .hero-copy>*:nth-child(4){animation-delay:.21s}.hero .hero-copy>*:nth-child(5){animation-delay:.28s}.hero .hero-copy>*:nth-child(6){animation-delay:.35s}.hero .hero-copy>*:nth-child(7){animation-delay:.42s}
+  .hero .hero-banner-card{animation:heroInR .8s cubic-bezier(.2,.7,.2,1) .2s both}
+}
+@keyframes caretBlink{50%{opacity:0}}
+@keyframes chipPulse{70%{box-shadow:0 0 0 9px rgba(245,179,1,0)}100%{box-shadow:0 0 0 0 rgba(245,179,1,0)}}
+@keyframes chipFloat{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+@keyframes heroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes heroInR{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
+</style>
 </head>
 <body>
 
@@ -974,14 +1010,16 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
   </div>
   <div class="hero-stage">
   <div class="hero-copy">
+    <a class="hero-chip" id="heroChip" href="/blog/vu-spring-2027-admission" hidden></a>
     <p class="kicker reveal in">Nibaha Haq · Preparation Notes</p>
     <h1 class="hero-title reveal in"><span class="hl">VU Midterm</span> &amp; Finalterm Preparation Notes</h1>
+    <p class="hero-type" aria-hidden="true">Notes for <b id="heroType" data-words="CS201,MGT101,ENG101,CS101,PSY101,STA301,CS301,ECO401">CS201</b><i class="caret"></i></p>
     <p class="hero-text reveal in">Code-wise Midterm and Finalterm preparation notes and ready notes for 606+ VU course codes, with objective and subjective preparation arranged for quick, focused revision.</p>
     <div class="hero-quick-services reveal" data-delay="2">
-      <a href="/notes"><b>01</b><strong>Preparation Notes</strong><span>Ready study notes by code</span></a>
-      <a href="/services/midterm-files"><b>02</b><strong>Midterm Preparation Notes</strong><span>Objective + Subjective notes</span></a>
-      <a href="/services/finalterm-files"><b>03</b><strong>Finalterm Preparation Notes</strong><span>4 CGPA preparation notes</span></a>
-      <a href="/services/final-year-project"><b>04</b><strong>Final Year Project Guide</strong><span>Topic, proposal &amp; viva help</span></a>
+      <a href="/notes"><b>01</b><strong>Ready Notes</strong><span>Study notes by course code</span></a>
+      <a href="/services/midterm-files"><b>02</b><strong>Midterm Notes</strong><span>Objective + Subjective notes</span></a>
+      <a href="/services/finalterm-files"><b>03</b><strong>Finalterm Notes</strong><span>4 CGPA preparation notes</span></a>
+      <a href="/services/final-year-project"><b>04</b><strong>Final Year Project</strong><span>Topic, proposal &amp; viva help</span></a>
     </div>
     <div class="hero-actions reveal" data-delay="3">
       <a class="btn primary" data-whatsapp="Hello Nibaha Haq, I need preparation notes." target="_blank" rel="noopener" href="https://wa.me/923295209868?text=Hello%20Nibaha%20Haq%2C%20I%20need%20exam%20files.">Contact on WhatsApp</a>
@@ -994,6 +1032,14 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
     <span class="banner-pill">Preparation Notes</span>
     <h2>One place for preparation notes.</h2>
     <p>Select your course code and get subject-wise Midterm and Finalterm notes.</p>
+    <div class="code-chips" aria-label="Popular course codes">
+      <a href="/blog/cs201-introduction-to-programming-notes">CS201</a>
+      <a href="/blog/mgt101-financial-accounting-notes">MGT101</a>
+      <a href="/blog/eng101-english-comprehension-notes">ENG101</a>
+      <a href="/blog/cs101-introduction-to-computing-notes">CS101</a>
+      <a href="/blog/psy101-introduction-to-psychology-notes">PSY101</a>
+      <a href="/blog/sta301-statistics-and-probability-notes">STA301</a>
+    </div>
     <div class="banner-stats" id="stats">
       <div><strong data-count="3">0</strong><span>Years</span></div>
       <div><strong data-count="200">0</strong><span>Students</span></div>
@@ -1695,7 +1741,7 @@ safe("footer-year", () => {
 });
 </script>
 <script src="/assets/chat-widget.js?v=3" defer></script>
-<script src="/assets/home-start.js?v=2" defer></script>
+<script src="/assets/home-start.js?v=3" defer></script>
 <script id="home-tabs">
 (function(){
   var ids=["reviews","finals-reviews","achievements","achievements-2026"],labels=["WhatsApp reviews","Finals 2026 reviews","CGPA results","Spring 2026 results"];

@@ -50,7 +50,19 @@
     var boxes=$$('.ss-check input');if(!boxes.length)return;var K='nh-adm-checklist',s={};
     try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
     boxes.forEach(function(b){var k=b.getAttribute('data-k');b.checked=!!s[k];b.addEventListener('change',function(){s[k]=b.checked;try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}})})}
-  function init(){banner();fill();finder();calc();install();checklist();
+  function heroChip(){
+    var c=$('#heroChip');if(!c||!D)return;var n=left(D.admission.last_date);
+    if(n>0){c.textContent=D.admission.term+' admission: '+n+(n===1?' day left':' days left');c.hidden=false}}
+  function heroType(){
+    var el=$('#heroType');if(!el)return;var w=(el.getAttribute('data-words')||'').split(',').filter(Boolean);if(w.length<2)return;
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var i=0,k=w[0].length,del=true,t;
+    function tick(){var cur=w[i];
+      if(del){k--;el.textContent=cur.slice(0,k);if(k<=0){del=false;i=(i+1)%w.length;t=260}else t=55}
+      else{var nx=w[i];k++;el.textContent=nx.slice(0,k);if(k>=nx.length){del=true;t=1700}else t=95}
+      setTimeout(tick,t)}
+    setTimeout(tick,1800)}
+  function init(){banner();fill();heroChip();heroType();finder();calc();install();checklist();
     $$('[data-ics]').forEach(function(b){b.addEventListener('click',ics)});
     if($('#ssBar'))document.body.classList.add('has-ss-bar')}
   fetch('/assets/site-dates.json?v=1').then(function(r){return r.json()}).then(function(j){D=j}).catch(function(){}).then(function(){
