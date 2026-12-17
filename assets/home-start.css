@@ -81,3 +81,11 @@
 .easy-guide .eg-head+.eg-note{margin:0 0 .7rem;background:none;padding:0}
 .easy-guide a{color:#00448B;font-weight:600;text-decoration:underline}
 @media(max-width:520px){.easy-guide{padding:1rem 1rem 1.1rem 1.3rem}}
+
+/* Key dates: vertical slider, 3 rows visible */
+.hd-view{overflow:hidden;height:calc(3*var(--hdh,112px) + 2*8px);border-radius:14px}
+.hd-track.hd-rows{display:flex;flex-direction:column;gap:8px;will-change:transform}
+.hd-view .hd-row{height:var(--hdh,112px);flex:0 0 var(--hdh,112px);box-sizing:border-box;overflow:hidden}
+.hd-view .hd-row:hover{transform:none}
+.hd-view .hd-lab small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:520px){.hd-view{--hdh:150px}.hd-view .hd-row{display:grid;grid-template-columns:3rem 1fr;column-gap:.8rem;align-content:center}.hd-view .hd-date{grid-row:1/3}.hd-view .hd-row em{grid-column:2;justify-self:start;margin-top:.3rem}}

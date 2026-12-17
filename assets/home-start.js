@@ -65,10 +65,11 @@
     var box=$('#hdRows');if(!box||!D)return;var A=D.admission||{},F=D.fall2026||{},CAL='/blog/vu-fall-2026-semester-calendar',ADM='/blog/vu-spring-2027-admission';
     function lg(iso){return new Date(iso+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}
     function sh(iso){return new Date(iso+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long'})}
+    function rng(s,e){var x=new Date(s+'T00:00:00'),y=new Date((e||s)+'T00:00:00');return x.getMonth()===y.getMonth()&&e?x.getDate()+' to '+sh(e):sh(s)+' to '+sh(e||s)}
     var ac=[];
-    if(F.midterm_exam)ac.push({s:F.midterm_exam,e:F.midterm_end,l:'Mid-term exams',sub:F.midterm_end?sh(F.midterm_exam)+' to '+sh(F.midterm_end)+' (ongoing)':'',h:CAL});
-    if(F.midterm_reschedule_last_date)ac.push({s:F.midterm_reschedule_last_date,l:'Mid-term rescheduling: last date',sub:'Before 11:00 AM. Rescheduled exam: '+(F.midterm_reschedule_exam?sh(F.midterm_reschedule_exam):''),h:CAL+'#midterm-update'});
-    if(F.midterm_result_expected_start)ac.push({s:F.midterm_result_expected_start,e:F.midterm_result_expected_end,x:1,l:'Mid-term result (expected)',sub:'Expected '+sh(F.midterm_result_expected_start)+' to '+sh(F.midterm_result_expected_end||F.midterm_result_expected_start),h:CAL+'#midterm-update'});
+    if(F.midterm_exam)ac.push({s:F.midterm_exam,e:F.midterm_end,l:'Mid-term exams',sub:F.midterm_end?rng(F.midterm_exam,F.midterm_end)+' (ongoing)':'',h:CAL});
+    if(F.midterm_reschedule_last_date)ac.push({s:F.midterm_reschedule_last_date,l:'Mid-term rescheduling deadline',sub:'Before 11:00 AM. New exam: '+(F.midterm_reschedule_exam?sh(F.midterm_reschedule_exam):''),h:CAL+'#midterm-update'});
+    if(F.midterm_result_expected_start)ac.push({s:F.midterm_result_expected_start,e:F.midterm_result_expected_end,x:1,l:'Mid-term result (expected)',sub:'Expected '+rng(F.midterm_result_expected_start,F.midterm_result_expected_end||F.midterm_result_expected_start),h:CAL+'#midterm-update'});
     if(F.finalterm_datesheet_expected)ac.push({s:F.finalterm_datesheet_expected,l:'Final-term datesheet (expected)',sub:'Expected around '+sh(F.finalterm_datesheet_expected),h:CAL+'#midterm-update'});
     if(F.finalterm_exam)ac.push({s:F.finalterm_exam,l:'Final-term exams',sub:new Date(F.finalterm_exam+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',year:'numeric'}),h:CAL});
     if(F.finalterm_result)ac.push({s:F.finalterm_result,l:'Final-term result',sub:new Date(F.finalterm_result+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',year:'numeric'}),h:CAL});
@@ -78,8 +79,8 @@
     if(A.classes_start)ad.push({s:A.classes_start,l:(A.term||'Next semester')+' classes begin',sub:'',h:ADM});
     function live(x){return left(x.e||x.s)>=0}
     function eff(x){return Math.max(0,left(x.s))}
-    ac=ac.filter(live).sort(function(a,b){return eff(a)-eff(b)||(a.s<b.s?-1:1)}).slice(0,3);
-    ad=ad.filter(live).sort(function(a,b){return a.s<b.s?-1:1}).slice(0,1);
+    ac=ac.filter(live).sort(function(a,b){return eff(a)-eff(b)||(a.s<b.s?-1:1)});
+    ad=ad.filter(live).sort(function(a,b){return a.s<b.s?-1:1});
     var L=ac.concat(ad).sort(function(a,b){return eff(a)-eff(b)||(a.s<b.s?-1:1)});
     if(!L.length)return;box.textContent='';
     L.forEach(function(x,i){var d=new Date(x.s+'T00:00:00'),n=left(x.s),on=n<0;
@@ -87,7 +88,24 @@
       var dt=document.createElement('span');dt.className='hd-date';var b=document.createElement('b');b.textContent=d.getDate();var m=document.createElement('i');m.textContent=d.toLocaleDateString('en-GB',{month:'short'});dt.appendChild(b);dt.appendChild(m);
       var lb=document.createElement('span');lb.className='hd-lab';lb.appendChild(document.createTextNode(x.l));var sm=document.createElement('small');sm.textContent=x.sub||lg(x.s);lb.appendChild(sm);
       var em=document.createElement('em');em.textContent=on?(x.x?'Expected now':'Ongoing'):dayText(n);
-      a.appendChild(dt);a.appendChild(lb);a.appendChild(em);box.appendChild(a)})}
+      a.appendChild(dt);a.appendChild(lb);a.appendChild(em);box.appendChild(a)});
+    if(L.length>3)hdSlide(box)}
+  function hdSlide(box){
+    var rows=[].slice.call(box.children),N=rows.length,view=document.createElement('div');view.className='hd-view';
+    box.parentNode.insertBefore(view,box);view.appendChild(box);box.classList.add('hd-track');
+    rows.slice(0,3).forEach(function(r){var c=r.cloneNode(true);c.setAttribute('aria-hidden','true');c.tabIndex=-1;c.classList.remove('next');box.appendChild(c)});
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,i=0,hold=0,gap=8;
+    function h(){return rows[0].offsetHeight+gap}
+    function mark(){[].slice.call(box.children).forEach(function(r,k){r.classList.toggle('next',k===i)})}
+    function go(n,anim){i=n;box.style.transition=anim&&!reduce?'transform .7s cubic-bezier(.4,0,.2,1)':'none';box.style.transform='translateY(-'+(i*h())+'px)';mark()}
+    function step(){if(hold>Date.now()||document.hidden)return;
+      if(i>=N){go(0,false);void box.offsetHeight}
+      go(i+1,true);
+      if(i>=N)setTimeout(function(){if(i>=N)go(0,false)},reduce?60:760)}
+    function pause(){hold=Date.now()+9000}
+    ['mouseenter','focusin','touchstart'].forEach(function(e){view.addEventListener(e,pause,{passive:true})});
+    window.addEventListener('resize',function(){go(i%N,false)});
+    mark();setInterval(step,reduce?5000:3400)}
   function heroPh(){
     var inp=$('#ssCode');if(!inp)return;if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
     var w=['CS201','MGT101','ENG101','PSY101','STA301','CS301','ECO401'],i=0;
