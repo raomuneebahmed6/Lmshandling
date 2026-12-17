@@ -1,16 +1,31 @@
 {
-  "updated": "2026-12-17",
-  "admission": {
-    "term": "Spring 2027",
-    "opens": "2026-12-01",
-    "last_date": "2027-02-19",
-    "fee_deadline": "2027-02-26",
-    "orientation_start": "2027-03-15",
-    "orientation_end": "2027-03-22",
-    "classes_start": "2027-03-22",
-    "processing_fee": 500,
-    "applies_to": "non-merit programs",
-    "portal": "vu.edu.pk/apply",
-    "guide": "/blog/vu-spring-2027-admission"
-  }
+ "updated": "2026-12-17",
+ "admission": {
+  "term": "Spring 2027",
+  "opens": "2026-12-01",
+  "last_date": "2027-02-19",
+  "fee_deadline": "2027-02-26",
+  "orientation_start": "2027-03-15",
+  "orientation_end": "2027-03-22",
+  "classes_start": "2027-03-22",
+  "processing_fee": 500,
+  "applies_to": "non-merit programs",
+  "portal": "vu.edu.pk/apply",
+  "guide": "/blog/vu-spring-2027-admission"
+ },
+ "fall2026": {
+  "source": "Official Fall 2026 academic calendar, shared by the site owner on 2026-12-17",
+  "study_program_change_existing": "2026-09-04",
+  "course_selection_opens": "2026-09-18",
+  "course_exemption_last_date": "2026-10-10",
+  "classes_start": "2026-10-12",
+  "orientation_new_students": "2026-10-12",
+  "study_program_change_last_date": "2026-10-20",
+  "semester_unfreeze_last_date": "2026-10-27",
+  "add_drop_last_date": "2026-10-27",
+  "need_based_scholarship_last_date": "2026-10-30",
+  "midterm_exam": "2026-12-07",
+  "finalterm_exam": "2027-01-25",
+  "finalterm_result": "2027-02-25"
+ }
 }
