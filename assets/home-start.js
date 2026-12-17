@@ -58,22 +58,35 @@
     var c2=$('#heroChip2'),F=D.fall2026||{},best=null;
     [[F.midterm_exam,'Mid-term exams','/services/midterm-files'],[F.finalterm_exam,'Final-term exams','/services/finalterm-files']].forEach(function(x){
       if(!x[0])return;var d=left(x[0]);if(d>=0&&d<=45&&(!best||d<best.d))best={d:d,l:x[1],h:x[2]}});
-    if(c2&&best){c2.textContent=best.l+': '+dayText(best.d);c2.href=best.h;c2.hidden=false}}
+    var on=F.midterm_exam&&F.midterm_end&&left(F.midterm_exam)<0&&left(F.midterm_end)>=0;
+    if(c2&&on){c2.textContent='Mid-term exams: ongoing until '+new Date(F.midterm_end+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long'});c2.href='/services/midterm-files';c2.hidden=false}
+    else if(c2&&best){c2.textContent=best.l+': '+dayText(best.d);c2.href=best.h;c2.hidden=false}}
   function heroDates(){
-    var box=$('#hdRows');if(!box||!D)return;var A=D.admission||{},F=D.fall2026||{};
-    var L=[[F.midterm_exam,'Mid-term exams','','/blog/vu-fall-2026-semester-calendar'],
-      [F.finalterm_exam,'Final-term exams','','/blog/vu-fall-2026-semester-calendar'],
-      [A.last_date,'Admission last date','Non-merit programs','/blog/vu-spring-2027-admission'],
-      [F.finalterm_result,'Final-term result','','/blog/vu-fall-2026-semester-calendar'],
-      [A.fee_deadline,'Admission fee deadline','Rs. '+(A.processing_fee||500)+' processing fee','/blog/vu-spring-2027-admission'],
-      [A.classes_start,(A.term||'Next semester')+' classes begin','','/blog/vu-spring-2027-admission']]
-      .filter(function(x){return x[0]&&left(x[0])>=0}).sort(function(a,b){return a[0]<b[0]?-1:1}).slice(0,4);
+    var box=$('#hdRows');if(!box||!D)return;var A=D.admission||{},F=D.fall2026||{},CAL='/blog/vu-fall-2026-semester-calendar',ADM='/blog/vu-spring-2027-admission';
+    function lg(iso){return new Date(iso+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}
+    function sh(iso){return new Date(iso+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long'})}
+    var ac=[];
+    if(F.midterm_exam)ac.push({s:F.midterm_exam,e:F.midterm_end,l:'Mid-term exams',sub:F.midterm_end?sh(F.midterm_exam)+' to '+sh(F.midterm_end)+' (ongoing)':'',h:CAL});
+    if(F.midterm_reschedule_last_date)ac.push({s:F.midterm_reschedule_last_date,l:'Mid-term rescheduling: last date',sub:'Before 11:00 AM. Rescheduled exam: '+(F.midterm_reschedule_exam?sh(F.midterm_reschedule_exam):''),h:CAL+'#midterm-update'});
+    if(F.midterm_result_expected_start)ac.push({s:F.midterm_result_expected_start,e:F.midterm_result_expected_end,x:1,l:'Mid-term result (expected)',sub:'Expected '+sh(F.midterm_result_expected_start)+' to '+sh(F.midterm_result_expected_end||F.midterm_result_expected_start),h:CAL+'#midterm-update'});
+    if(F.finalterm_datesheet_expected)ac.push({s:F.finalterm_datesheet_expected,l:'Final-term datesheet (expected)',sub:'Expected around '+sh(F.finalterm_datesheet_expected),h:CAL+'#midterm-update'});
+    if(F.finalterm_exam)ac.push({s:F.finalterm_exam,l:'Final-term exams',sub:new Date(F.finalterm_exam+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',year:'numeric'}),h:CAL});
+    if(F.finalterm_result)ac.push({s:F.finalterm_result,l:'Final-term result',sub:new Date(F.finalterm_result+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',year:'numeric'}),h:CAL});
+    var ad=[];
+    if(A.last_date)ad.push({s:A.last_date,l:'Admission last date',sub:'Non-merit programs',h:ADM});
+    if(A.fee_deadline)ad.push({s:A.fee_deadline,l:'Admission fee deadline',sub:'Rs. '+(A.processing_fee||500)+' processing fee',h:ADM});
+    if(A.classes_start)ad.push({s:A.classes_start,l:(A.term||'Next semester')+' classes begin',sub:'',h:ADM});
+    function live(x){return left(x.e||x.s)>=0}
+    function eff(x){return Math.max(0,left(x.s))}
+    ac=ac.filter(live).sort(function(a,b){return eff(a)-eff(b)||(a.s<b.s?-1:1)}).slice(0,3);
+    ad=ad.filter(live).sort(function(a,b){return a.s<b.s?-1:1}).slice(0,1);
+    var L=ac.concat(ad).sort(function(a,b){return eff(a)-eff(b)||(a.s<b.s?-1:1)});
     if(!L.length)return;box.textContent='';
-    L.forEach(function(x,i){var d=new Date(x[0]+'T00:00:00'),n=left(x[0]);
-      var a=document.createElement('a');a.className='hd-row'+(i===0?' next':'');a.href=x[3];
+    L.forEach(function(x,i){var d=new Date(x.s+'T00:00:00'),n=left(x.s),on=n<0;
+      var a=document.createElement('a');a.className='hd-row'+(i===0?' next':'');a.href=x.h;
       var dt=document.createElement('span');dt.className='hd-date';var b=document.createElement('b');b.textContent=d.getDate();var m=document.createElement('i');m.textContent=d.toLocaleDateString('en-GB',{month:'short'});dt.appendChild(b);dt.appendChild(m);
-      var lb=document.createElement('span');lb.className='hd-lab';lb.appendChild(document.createTextNode(x[1]));var sm=document.createElement('small');sm.textContent=x[2]||d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',year:'numeric'});lb.appendChild(sm);
-      var em=document.createElement('em');em.textContent=dayText(n);
+      var lb=document.createElement('span');lb.className='hd-lab';lb.appendChild(document.createTextNode(x.l));var sm=document.createElement('small');sm.textContent=x.sub||lg(x.s);lb.appendChild(sm);
+      var em=document.createElement('em');em.textContent=on?(x.x?'Expected now':'Ongoing'):dayText(n);
       a.appendChild(dt);a.appendChild(lb);a.appendChild(em);box.appendChild(a)})}
   function heroPh(){
     var inp=$('#ssCode');if(!inp)return;if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
@@ -91,6 +104,6 @@
   function init(){banner();fill();heroChip();heroDates();heroPh();finder();calc();install();checklist();
     $$('[data-ics]').forEach(function(b){b.addEventListener('click',ics)});
     if($('#ssBar'))document.body.classList.add('has-ss-bar')}
-  fetch('/assets/site-dates.json?v=1').then(function(r){return r.json()}).then(function(j){D=j}).catch(function(){}).then(function(){
+  fetch('/assets/site-dates.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){D=j}).catch(function(){}).then(function(){
     if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()});
 })();

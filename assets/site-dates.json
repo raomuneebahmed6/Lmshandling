@@ -26,6 +26,18 @@
   "need_based_scholarship_last_date": "2026-10-30",
   "midterm_exam": "2026-12-07",
   "finalterm_exam": "2027-01-25",
-  "finalterm_result": "2027-02-25"
+  "finalterm_result": "2027-02-25",
+  "midterm_end": "2026-12-22",
+  "midterm_reschedule_last_date": "2026-12-23",
+  "midterm_reschedule_exam": "2026-12-24",
+  "midterm_result_expected_start": "2027-01-02",
+  "midterm_result_expected_end": "2027-01-05",
+  "finalterm_datesheet_expected": "2027-01-15",
+  "notes": {
+   "midterm_end": "Given by the site owner; the official calendar lists only the start date.",
+   "midterm_reschedule": "VU notice published 9 December 2026: last date to apply 23 December 2026 before 11:00 AM; rescheduled exam on 24 December 2026 only.",
+   "midterm_result_expected": "Expected window, not published by VU.",
+   "finalterm_datesheet_expected": "Estimate, not published by VU."
+  }
  }
 }
