@@ -90,3 +90,16 @@
 .hd-view .hd-row:hover{transform:none}
 .hd-view .hd-lab small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 @media(max-width:520px){.hd-view{--hdh:150px}.hd-view .hd-row{display:grid;grid-template-columns:3rem 1fr;column-gap:.8rem;align-content:center}.hd-view .hd-date{grid-row:1/3}.hd-view .hd-row em{grid-column:2;justify-self:start;margin-top:.3rem}}
+
+/* Key dates slider: white cards so the list stands out on the blue panel */
+.hd-view{padding:2px 2px 2px 2px;box-sizing:content-box}
+.hd-view .hd-row{background:#fff;border:1px solid #fff;color:#032B57;box-shadow:0 10px 22px -14px rgba(0,20,60,.65);position:relative}
+.hd-view .hd-row:hover{background:#fff}
+.hd-view .hd-row.next{background:linear-gradient(180deg,#fffdf5,#fff6d9);border-color:#F5B301;box-shadow:0 12px 26px -14px rgba(245,179,1,.9)}
+.hd-view .hd-row.next::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:0 4px 4px 0;background:#F5B301}
+.hd-view .hd-date b{color:#00448B}
+.hd-view .hd-date i{color:#5b6f8a}
+.hd-view .hd-lab{color:#032B57}
+.hd-view .hd-lab small{color:#4a5d78}
+.hd-view .hd-row em{background:#00448B;color:#FFD66B}
+.hd-view .hd-row.next em{background:#F5B301;color:#032B57}
