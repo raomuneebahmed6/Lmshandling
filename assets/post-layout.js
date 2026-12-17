@@ -4,6 +4,7 @@
   if (!toc || !prose || toc.parentNode !== prose.parentNode) return;
   var sec = toc.parentNode;
   sec.classList.add("post-layout");
+  if (sec.querySelector(":scope > .easy-guide")) sec.classList.add("has-eg");
   var aside = document.createElement("aside");
   aside.className = "post-aside";
   aside.setAttribute("aria-label", "Sidebar");

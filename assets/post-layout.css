@@ -19,3 +19,11 @@
   .post-aside{grid-column:1;grid-row:1;position:static;max-height:none;overflow:visible}
   .post-aside .aside-card{display:none}
 }
+
+/* Easy Guide: a full-width first row above the article and the sidebar */
+.post-layout.has-eg>.easy-guide{grid-column:1/-1;grid-row:1;margin:0}
+.post-layout.has-eg>.post-aside,.post-layout.has-eg .prose{grid-row:2}
+@media (max-width:1024px){
+  .post-layout.has-eg>.post-aside{grid-row:2}
+  .post-layout.has-eg .prose{grid-row:3}
+}
