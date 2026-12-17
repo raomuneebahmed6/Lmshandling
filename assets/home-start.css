@@ -63,3 +63,21 @@
 @media (max-width:480px){.ss-calc{grid-template-columns:1fr}}
 
 .ss-two.ss-one{grid-template-columns:1fr}
+
+/* Nibaha Easy Guide card */
+.easy-guide{position:relative;background:#fff;border:1px solid #d3e2f4;border-radius:18px;padding:1.1rem 1.3rem 1.2rem 1.5rem;margin:1.2rem 0;box-shadow:0 14px 30px -20px rgba(3,43,87,.45);overflow:hidden;color:#032B57}
+.easy-guide::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,#00448B,#F5B301)}
+.eg-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.8rem}
+.eg-badge{flex:0 0 2.2rem;height:2.2rem;border-radius:50%;background:#00448B;color:#FFD66B;display:grid;place-items:center;font-weight:800;font-size:1.05rem;box-shadow:0 6px 14px -6px rgba(0,68,139,.7)}
+.eg-head strong{display:block;font-size:1.08rem;color:#00448B;line-height:1.2}
+.eg-head small{display:block;color:#5b6f8a;font-size:.82rem;margin-top:.1rem}
+.easy-guide ul,.easy-guide ol{margin:0;padding:0;list-style:none;display:grid;gap:.55rem}
+.eg-points li{position:relative;padding-left:1.7rem;line-height:1.55;font-size:.97rem}
+.eg-points li::before{content:"\2713";position:absolute;left:0;top:.05rem;width:1.2rem;height:1.2rem;border-radius:50%;background:#e6f2ff;color:#00448B;font-size:.72rem;font-weight:800;display:grid;place-items:center}
+.eg-steps{counter-reset:eg}
+.eg-steps li{counter-increment:eg;position:relative;padding-left:2.2rem;line-height:1.55;font-size:.97rem}
+.eg-steps li::before{content:counter(eg);position:absolute;left:0;top:.05rem;width:1.5rem;height:1.5rem;border-radius:50%;background:#00448B;color:#fff;font-size:.78rem;font-weight:700;display:grid;place-items:center}
+.eg-note{margin:.7rem 0 0;padding:.6rem .8rem;background:#fff8e6;border-radius:10px;font-size:.9rem;line-height:1.5}
+.easy-guide .eg-head+.eg-note{margin:0 0 .7rem;background:none;padding:0}
+.easy-guide a{color:#00448B;font-weight:600;text-decoration:underline}
+@media(max-width:520px){.easy-guide{padding:1rem 1rem 1.1rem 1.3rem}}
