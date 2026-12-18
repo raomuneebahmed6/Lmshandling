@@ -117,6 +117,7 @@
 - [Commerce](https://lmshandling.com/degrees/commerce)
 - [Computer Science](https://lmshandling.com/degrees/computer-science)
 - [Data Science](https://lmshandling.com/degrees/data-science)
+- [BBIT (Business & Information Technology, BS-Lateral)](https://lmshandling.com/degrees/bbit)
 - [Economics](https://lmshandling.com/degrees/economics)
 - [English Applied Linguistics](https://lmshandling.com/degrees/english-applied-linguistics)
 - [Faculty Arts](https://lmshandling.com/degrees/faculty-arts)
