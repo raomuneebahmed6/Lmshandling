@@ -43,6 +43,7 @@
 - [MCQ and Past Paper Practice Guide](https://lmshandling.com/blog/mcq-and-past-paper-practice-guide): study guide
 - [Midterm Notes Guide](https://lmshandling.com/blog/midterm-notes-preparation-guide): study guide
 - [Finalterm Notes Guide](https://lmshandling.com/blog/finalterm-notes-preparation-guide): study guide
+- [Final Term LMS Activities, Fall 2026](https://lmshandling.com/blog/vu-finalterm-lms-activities-2026): key dates, final-weeks plan and LMS deadline tracker
 - [Handle Your Own LMS](https://lmshandling.com/blog/how-to-handle-your-lms): study guide
 - [CS101 Introduction to Computing](https://lmshandling.com/blog/cs101-introduction-to-computing-notes): topics, preparation steps and FAQs
 - [CS201 Introduction to Programming](https://lmshandling.com/blog/cs201-introduction-to-programming-notes): topics, preparation steps and FAQs
