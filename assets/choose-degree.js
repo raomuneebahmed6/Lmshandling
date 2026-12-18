@@ -42,11 +42,13 @@ function initStart(){
       });
       if(!hasMaths&&g==="premed") notes.push("Pre-Medical students can apply for Computer Science, Information Technology, Software Engineering and Data Science, but must pass two extra Mathematics courses (6 credit hours) in the first year. These programs ask for at least 50% marks.");
       /* Mathematics */
-      if(hasMaths){ if(unk) put("mathematics","chk"); else if(m45) put("mathematics","open"); else put("mathematics","zs") } else put("mathematics","no");
+      if(hasMaths){ if(unk) put("mathematics","chk"); else if(m45) put("mathematics","open"); else put("mathematics","zs") } else { if(unk) put("mathematics","chk"); else if(m45) put("mathematics","open"); else put("mathematics","no") }
       /* Bio programs */
       var bioOK=(g==="premed"||g==="preeng"||g==="ics"), lifeOK=(g==="premed");
       function bio(sl,ok){ if(ok){ if(unk) put(sl,"chk"); else if(m45) put(sl,"open"); else put(sl,"no") } else if(lvl==="alevel"||lvl==="dae"||g==="other") put(sl,"chk"); else put(sl,"no") }
       bio("bioinformatics",bioOK); bio("biotechnology",lifeOK); bio("zoology",lifeOK);
+      if(!hasMaths&&m45&&!unk) notes.push("Mathematics: without Mathematics in your 12 years you can still apply if you have at least 45% marks, but you must study an extra Mathematics course as a deficiency.");
+      if(hasMaths&&below) notes.push("Mathematics: if your overall marks are below 45% but your Mathematics marks are above 50%, you can apply without the Zero Semester.");
       if(lvl==="alevel") notes.push("A-Level, Deeni Asnad and foreign qualifications need an equivalence certificate from IBCC or HEC.");
       if(lvl==="dae") notes.push("DAE: VU lists it as an equivalent qualification only for some programs. Confirm the equivalence with VU or IBCC before you apply.");
       if(below) notes.push("The Zero Semester is VU's route for candidates with less than 45% marks. It is not available for English (Applied Linguistics), the Computer Science family or the three lab-based science programs.");
