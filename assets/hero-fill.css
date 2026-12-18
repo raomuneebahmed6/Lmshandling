@@ -81,3 +81,8 @@ html body .top-bar.hide{transition:none!important;opacity:0;visibility:hidden}
 }
 
 .dropdown a.dd-apply{color:#0b63d1!important}
+
+/* FAQ hint: arrow pointing at the questions */
+.faq-list::before{content:"\2193  Click a question to see its answer";display:block;grid-column:1/-1;font-weight:700;font-size:.92rem;color:var(--teal,#00448B);margin:0 0 .15rem;animation:faqHint 1.6s ease-in-out infinite}
+@keyframes faqHint{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media(prefers-reduced-motion:reduce){.faq-list::before{animation:none}}

@@ -31,6 +31,7 @@
 - [VU Associate Degree admission](https://lmshandling.com/admissions/associate-degree): 25 two year programs, eligibility and fees
 - [VU Diploma admission](https://lmshandling.com/admissions/diplomas): 17 one year diplomas, eligibility and fees
 - [VU Short Courses](https://lmshandling.com/admissions/short-courses): one semester certificate courses, who can apply and fees
+- [Choose your degree](https://lmshandling.com/admissions/choose-your-degree): A short quiz and plain guide to what each program teaches, how much coding and maths it has, and where it can lead.
 - [VU admission schedule](https://lmshandling.com/admissions/schedule): Spring 2027 dates, last date 19 February 2027, classes from 22 March 2027
 - [VU scheme of study](https://lmshandling.com/admissions/scheme-of-study): duration and credit hours by level
 - [VU prospectus](https://lmshandling.com/admissions/prospectus): where to find the prospectus by term
