@@ -1000,6 +1000,26 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
 @media (max-width:860px){html body .hero .hero-banner-card.hd-card{display:flex!important}.hd-row em{font-size:.72rem}}
 @media (max-width:520px){.hero .hero-actions .btn{flex:1 1 100%;justify-content:center;text-align:center}.hs-field input{font-size:1rem}}
 </style>
+<style id="adm-nav2">
+/* nested Admissions dropdown (VU style): side flyouts on desktop, indented lists on phones */
+@media (min-width:1025px){
+  html body .main-nav .dropdown{overflow:visible;max-height:none;min-width:270px}
+  .dropdown .dd-sub{position:relative}
+  .dropdown .dd-sub>a.dd-parent{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+  .dropdown .dd-arrow{opacity:.55;font-size:1.25em;line-height:1}
+  .dropdown .dd-flyout{position:absolute;left:calc(100% + .4rem);top:-.6rem;min-width:250px;display:grid;background:#fff;border:1px solid rgba(3,43,87,.13);border-radius:16px;padding:.5rem;box-shadow:0 22px 44px -14px rgba(3,43,87,.32),0 6px 14px -6px rgba(3,43,87,.14);opacity:0;visibility:hidden;transform:translateX(-6px);transition:opacity .18s ease,transform .2s ease,visibility .18s}
+  .dropdown .dd-flyout::before{content:"";position:absolute;left:-.6rem;top:0;bottom:0;width:.6rem}
+  .dropdown .dd-sub:hover>.dd-flyout,.dropdown .dd-sub:focus-within>.dd-flyout{opacity:1;visibility:visible;transform:none}
+  .dropdown .dd-sub:hover>a.dd-parent,.dropdown .dd-sub:focus-within>a.dd-parent{background:var(--gold-soft,#fff3d6)}
+}
+@media (max-width:1024px){
+  .dropdown .dd-sub>a.dd-parent{font-weight:700}
+  .dropdown .dd-arrow{display:none}
+  .dropdown .dd-flyout{position:static;display:grid;opacity:1;visibility:visible;transform:none;border:0;box-shadow:none;background:none;padding:0 0 .2rem 1rem;min-width:0}
+}
+
+.dropdown a.dd-apply{color:#0b63d1!important}
+</style>
 </head>
 <body>
 
@@ -1024,7 +1044,7 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
   <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
   <nav class="main-nav" id="mainNav" aria-label="Main navigation">
     <a href="/">Home</a>
-    <div class="nav-item"><a href="/admissions/">Admissions <span class="nav-caret" aria-hidden="true">&#9662;</span></a><div class="dropdown"><a href="/blog/vu-spring-2027-admission">How to Apply 2027</a><a href="/admissions/undergraduate">Undergraduate</a><a href="/admissions/postgraduate">Postgraduate</a><a href="/admissions/diploma-short-courses">Diploma &amp; Short Courses</a><a href="/blog/vu-fee-structure-guide">Fee Structure</a><a href="/blog/vu-admission-eligibility-criteria-2026">Eligibility</a><a href="/blog/vu-scholarship-guide">Scholarships</a><a href="/admissions/admission-problems">Admission Problems</a><a class="dd-apply" href="https://www.vu.edu.pk/apply/" target="_blank" rel="noopener">Apply Now</a></div></div>
+    <div class="nav-item"><a href="/admissions/">Admissions <span class="nav-caret" aria-hidden="true">&#9662;</span></a><div class="dropdown"><div class="dd-sub"><a href="/admissions/undergraduate" class="dd-parent">Undergraduate <span class="dd-arrow" aria-hidden="true">&rsaquo;</span></a><div class="dd-flyout"><a href="/admissions/bs-lateral">BS-Lateral</a><a href="/admissions/bs">BS</a><a href="/admissions/bed">B.Ed</a><a href="/admissions/associate-degree">Associate Degree Programs</a></div></div><div class="dd-sub"><a href="/admissions/diploma-short-courses" class="dd-parent">Diplomas / Short Course <span class="dd-arrow" aria-hidden="true">&rsaquo;</span></a><div class="dd-flyout"><a href="/admissions/diplomas">Diplomas</a><a href="/admissions/short-courses">Short Courses</a></div></div><a href="/admissions/prospectus">Prospectus</a><a href="/admissions/schedule">Admission Schedule</a><a href="/blog/vu-fee-structure-guide">Fee Structure</a><div class="dd-sub"><a href="/blog/vu-spring-2027-admission" class="dd-parent">Procedure &amp; Guidelines <span class="dd-arrow" aria-hidden="true">&rsaquo;</span></a><div class="dd-flyout"><a href="/blog/vu-spring-2027-admission">How to Apply</a><a href="/blog/vu-spring-2027-admission#checklist">Documents &amp; Checklist</a><a href="/blog/vu-spring-2027-admission#form-pages">Admission Form Pages</a><a href="/admissions/admission-problems">Admission Problems</a><a href="https://vu.edu.pk/Admissions/AdmissionThroughBSEntryRoute.aspx" target="_blank" rel="noopener">Entry Option (official)</a><a href="https://vu.edu.pk/Admissions/TransferStudents.aspx" target="_blank" rel="noopener">Course Exemption (official)</a><a href="https://vu.edu.pk/pages/AdmissionForeign.aspx" target="_blank" rel="noopener">Foreign National (official)</a></div></div><a href="/admissions/scheme-of-study">Scheme of Study</a><a class="dd-apply" href="https://www.vu.edu.pk/apply/" target="_blank" rel="noopener">Apply Now</a><a href="https://vu.edu.pk/Apply/admitlist.aspx" target="_blank" rel="noopener">Admitted Candidates List</a></div></div>
     <a href="/notes">Notes</a>
     <a href="/services/midterm-files">Midterm</a>
     <a href="/services/finalterm-files">Finalterm</a>
