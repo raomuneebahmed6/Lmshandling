@@ -34,6 +34,7 @@
 - [Choose your degree](https://lmshandling.com/admissions/choose-your-degree): A short quiz and plain guide to what each program teaches, how much coding and maths it has, and where it can lead.
 - [VU admission schedule](https://lmshandling.com/admissions/schedule): Spring 2027 dates, last date 19 February 2027, classes from 22 March 2027
 - [VU scheme of study](https://lmshandling.com/admissions/scheme-of-study): duration and credit hours by level
+- [VU scholarships and rules](https://lmshandling.com/admissions/scholarships-and-rules): need-based and merit scholarship criteria, program change and freeze fees, one-admission rule, overseas fees
 - [VU prospectus](https://lmshandling.com/admissions/prospectus): where to find the prospectus by term
 - [Degrees](https://lmshandling.com/degrees/): faculty-wise degree pages with course codes
 

@@ -811,6 +811,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lmshandling.com/admissions/scholarships-and-rules</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lmshandling.com/admissions/prospectus</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
