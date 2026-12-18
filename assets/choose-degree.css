@@ -1,0 +1,46 @@
+/* Choose your degree: eligibility checker, compare table, roadmap, enrolled-student help */
+.cd2-chips{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1.2rem}
+.cd2-chips a{display:inline-block;background:#eef4fb;border:1px solid var(--line,#dbe4ef);border-radius:999px;padding:.45rem 1rem;font-weight:600;color:var(--teal,#00448B);text-decoration:none}
+.cd2-chips a:hover{background:#dfeaf7}
+.cd2-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem 1.1rem;max-width:860px}
+.cd2-form label{display:flex;flex-direction:column;gap:.35rem;font-weight:600;color:var(--ink,#0b2545)}
+.cd2-form select{padding:.65rem .7rem;border:1px solid var(--line,#dbe4ef);border-radius:10px;background:#fff;font:inherit;min-height:44px}
+.cd2-form .cd2-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.6rem}
+.cd2-out{margin-top:1.2rem;max-width:960px}
+.cd2-box{border:1px solid var(--line,#dbe4ef);border-radius:16px;background:#fff;padding:1rem 1.2rem;margin:0 0 .9rem}
+.cd2-box h3{margin:.1rem 0 .6rem;font-size:1.05rem}
+.cd2-box.ok{border-color:#2a9d6f;background:#f2fbf6}
+.cd2-box.zs{border-color:var(--gold,#e9b44c);background:#fffdf6}
+.cd2-box.chk{border-color:#6b8fb8;background:#f4f8fd}
+.cd2-box.no{border-color:#c9a0a0;background:#fdf6f6}
+.cd2-pills{display:flex;flex-wrap:wrap;gap:.5rem;margin:.2rem 0 0;padding:0;list-style:none}
+.cd2-pills a{display:inline-block;padding:.3rem .8rem;border-radius:999px;background:#fff;border:1px solid var(--line,#dbe4ef);color:var(--teal,#00448B);font-weight:600;text-decoration:none;font-size:.92rem}
+.cd2-pills a:hover{background:#eef4fb}
+.cd2-note{margin:.5rem 0 0;font-size:.9rem;opacity:.9;line-height:1.5}
+.cd2-filter{display:flex;flex-wrap:wrap;gap:.7rem 1rem;margin:0 0 .9rem}
+.cd2-filter label{display:flex;flex-direction:column;gap:.25rem;font-weight:600;font-size:.9rem}
+.cd2-filter select{padding:.5rem .6rem;border:1px solid var(--line,#dbe4ef);border-radius:10px;background:#fff;font:inherit;min-height:44px}
+.cd2-tablewrap{overflow-x:auto;border:1px solid var(--line,#dbe4ef);border-radius:14px;background:#fff}
+.cd2-table{width:100%;border-collapse:collapse;min-width:720px}
+.cd2-table th,.cd2-table td{padding:.65rem .75rem;text-align:left;border-bottom:1px solid var(--line,#dbe4ef);font-size:.93rem;vertical-align:top}
+.cd2-table th{background:#eef4fb;color:var(--ink,#0b2545);position:sticky;top:0}
+.cd2-table tr:last-child td{border-bottom:0}
+.cd2-table a{color:var(--teal,#00448B);font-weight:600}
+.cd2-tag{display:inline-block;border-radius:999px;padding:.1rem .6rem;font-size:.82rem;font-weight:600;background:#eef4fb}
+.cd2-tag.High{background:#fde8e8}.cd2-tag.Medium{background:#fff3d6}.cd2-tag.Low{background:#e3f5ec}
+.cd2-people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.cd2-people .cd-card ul{margin:.3rem 0 .4rem}
+.cd2-road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-top:1rem}
+.cd2-sem{border:1px solid var(--line,#dbe4ef);border-radius:14px;background:#fff;padding:.8rem .9rem}
+.cd2-sem.heavy{border-color:var(--gold,#e9b44c);background:#fffdf6}
+.cd2-sem h4{margin:0 0 .3rem;font-size:1rem}
+.cd2-sem p{margin:.15rem 0;font-size:.9rem;line-height:1.45}
+.cd2-sem details summary{cursor:pointer;color:var(--teal,#00448B);font-weight:600;font-size:.9rem;margin-top:.3rem}
+.cd2-sem ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.88rem;line-height:1.45}
+.cd2-flag{display:inline-block;font-size:.78rem;font-weight:700;background:var(--gold,#e9b44c);color:#0b2545;border-radius:999px;padding:.05rem .55rem;margin-left:.3rem}
+.cd2-share{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+.cd2-steps{margin:.3rem 0 .6rem;padding-left:1.2rem;line-height:1.6}
+@media(max-width:1024px){.cd2-road{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.cd2-form,.cd2-people{grid-template-columns:minmax(0,1fr)}.cd2-road{grid-template-columns:minmax(0,1fr)}}
+.cd2-form label[hidden],.cd2-box[hidden],.cd2-out[hidden]{display:none}
+.cd2-filter label,.cd2-form label{min-width:0;max-width:100%}.cd2-filter select,.cd2-form select{max-width:100%;width:100%}@media(min-width:701px){.cd2-filter select{width:auto;min-width:200px}}
