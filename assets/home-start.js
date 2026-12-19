@@ -24,7 +24,7 @@
     L.push('END:VCALENDAR');var blob=new Blob([L.join('\r\n')],{type:'text/calendar;charset=utf-8'});var u=URL.createObjectURL(blob),x=document.createElement('a');x.href=u;x.download='vu-admission-deadlines.ics';document.body.appendChild(x);x.click();setTimeout(function(){URL.revokeObjectURL(u);x.remove()},500)}
   function finder(){
     var inp=$('#ssCode'),out=$('#ssResults');if(!inp||!out)return;
-    function load(cb){if(CI)return cb();fetch('/assets/course-index.json?v=1').then(function(r){return r.json()}).then(function(j){CI=j;cb()}).catch(function(){})}
+    function load(cb){if(CI)return cb();fetch('/assets/course-index.json?v=2').then(function(r){return r.json()}).then(function(j){CI=j;cb()}).catch(function(){})}
     function render(){
       var q=inp.value.trim().toLowerCase().replace(/\s+/g,'');out.textContent='';if(q.length<2)return;
       var hasD=/\d/.test(q);var m=CI.filter(function(e){return e.c.toLowerCase().indexOf(q)===0||(!hasD&&e.n.toLowerCase().replace(/\s+/g,'').indexOf(q)>-1)}).slice(0,6);

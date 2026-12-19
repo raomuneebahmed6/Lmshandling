@@ -101,3 +101,7 @@ html body .site-header{transition:top .35s cubic-bezier(.2,.7,.2,1),background .
 html body .site-header.scrolled{transform:none;top:10px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 html body .site-header.nav-open{top:44px;-webkit-backdrop-filter:none;backdrop-filter:none}
 @media (max-width:1024px){html body .site-header.nav-open{top:34px}}
+
+/* decorative blobs must never create sideways scroll on phones */
+html body .hero-bg{overflow:hidden}
+html,body{overflow-x:clip}
