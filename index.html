@@ -1021,6 +1021,7 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
 .dropdown a.dd-apply{color:#0b63d1!important}
 </style>
 <style id="faq-hint">/* FAQ hint: arrow pointing at the questions */.faq-list::before{content:"\2193  Click a question to see its answer";display:block;grid-column:1/-1;font-weight:700;font-size:.92rem;color:var(--teal,#00448B);margin:0 0 .15rem;animation:faqHint 1.6s ease-in-out infinite}@keyframes faqHint{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}@media(prefers-reduced-motion:reduce){.faq-list::before{animation:none}}</style>
+<style id="tb-links">/* top bar: three main services on one line */.top-bar-msg.tb-links{display:flex;align-items:center;gap:0;flex-wrap:nowrap;min-width:0;overflow:hidden;white-space:nowrap}.top-bar-msg.tb-links a{color:#fff;font-weight:600;display:inline-flex;align-items:center;padding:0 1.1rem;position:relative}.top-bar-msg.tb-links a:first-child{padding-left:0}.top-bar-msg.tb-links a+a::before{content:"";position:absolute;left:0;top:50%;width:1px;height:12px;margin-top:-6px;background:rgba(255,255,255,.35)}.top-bar-msg.tb-links a:hover{color:var(--gold-soft,#ffd36b)}.top-bar-msg.tb-links .tb-short{display:none!important}@media (max-width:760px){.top-bar-msg.tb-links a{padding:0 .6rem}.top-bar-msg.tb-links .tb-full{display:none!important}.top-bar-msg.tb-links .tb-short{display:inline!important}}</style>
 </head>
 <body>
 
@@ -1032,7 +1033,7 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
 </a>
 
 <div class="top-bar" id="topBar">
-  <a class="top-bar-msg" href="/services/"><span class="tb-full">📄 Midterm &amp; Finalterm Notes Available</span><span class="tb-short">📄 Notes Available</span></a>
+  <div class="top-bar-msg tb-links"><a href="/services/lms-guidance"><span class="tb-full">LMS Handling Guide</span><span class="tb-short">LMS Guide</span></a><a href="/services/final-year-project"><span class="tb-full">Final Year Project Help</span><span class="tb-short">FYP Help</span></a><a href="/services/"><span class="tb-full">Midterm &amp; Finalterm Notes</span><span class="tb-short">Notes</span></a></div>
   <div class="top-bar-social">
     
     <a class="top-bar-link top-bar-wa" data-whatsapp="Hello Nibaha Haq, I need preparation notes." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" href="https://wa.me/923295209868?text=Hello%20Nibaha%20Haq%2C%20I%20need%20exam%20files."><span class="tb-full">WhatsApp</span><span class="tb-short">💬</span></a>
