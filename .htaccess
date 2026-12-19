@@ -35,6 +35,7 @@ RewriteRule ^blog/graded-discussion-board-guide(\.html)?/?$ /blog/vu-gdb-graded-
 RewriteRule ^blog/mgt662-supply-chain-management-notes(\.html)?/?$ /blog/mgt662-final-year-project-ii-guide [R=301,L,NC]
 RewriteRule ^blog/edu631-final-year-project-guide(\.html)?/?$ /blog/edua631-final-year-project-guide [R=301,L,NC]
 RewriteRule ^blog/edu632-final-year-project-guide(\.html)?/?$ /blog/edub631-final-year-project-guide [R=301,L,NC]
+RewriteRule ^blog/com620-final-year-project-guide(\.html)?/?$ /blog/com619-final-year-project-guide [R=301,L,NC]
 RewriteRule ^blog/lecture-attendance-tracking-guide(\.html)?/?$ /blog/vu-attendance-guide [R=301,L,NC]
 RewriteRule ^blog/failed-subject-recovery-guide(\.html)?/?$ /blog/vu-failed-subject-guide [R=301,L,NC]
 RewriteRule ^blog/semester-freeze-guide(\.html)?/?$ /blog/vu-semester-freeze-guide [R=301,L,NC]
