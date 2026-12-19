@@ -95,3 +95,9 @@ html body .top-bar.hide{transition:none!important;opacity:0;visibility:hidden}
 .top-bar-msg.tb-links a:hover{color:var(--gold-soft,#ffd36b)}
 .top-bar-msg.tb-links .tb-short{display:none!important}
 @media (max-width:760px){.top-bar-msg.tb-links a{padding:0 .6rem}.top-bar-msg.tb-links .tb-full{display:none!important}.top-bar-msg.tb-links .tb-short{display:inline!important}}
+
+/* Sticky header: move with "top" instead of transform and do not animate backdrop-filter (avoids a partial white paint glitch in Chrome) */
+html body .site-header{transition:top .35s cubic-bezier(.2,.7,.2,1),background .35s,box-shadow .35s,border-color .35s}
+html body .site-header.scrolled{transform:none;top:10px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+html body .site-header.nav-open{top:44px;-webkit-backdrop-filter:none;backdrop-filter:none}
+@media (max-width:1024px){html body .site-header.nav-open{top:34px}}
