@@ -34,13 +34,12 @@ function initStart(){
       /* English: no zero semester; Islamic Studies: page states no rule */
       var en="english-applied-linguistics"; if(unk) put(en,"chk"); else if(m45) put(en,"open"); else put(en,"no");
       var isl="islamic-studies"; if(unk) put(isl,"chk"); else if(m45) put(isl,"open"); else put(isl,"chk");
-      /* CS family: Maths + 50%; Pre-Medical may join with 2 extra Maths courses */
+      /* CS family: 50% marks; without Maths: 6 credit hours of Maths deficiency courses (Fall 2026 prospectus) */
       CS.forEach(function(sl){
         if(hasMaths){ if(unk) put(sl,"chk"); else if(m50) put(sl,"open"); else put(sl,"no") }
-        else if(g==="premed"){ if(unk) put(sl,"chk"); else if(m50) put(sl,"open"); else put(sl,"no") }
-        else put(sl,"no");
+        else { if(unk) put(sl,"chk"); else if(m50) put(sl,"open"); else put(sl,"no") }
       });
-      if(!hasMaths&&g==="premed") notes.push("Pre-Medical students can apply for Computer Science, Information Technology, Software Engineering and Data Science, but must pass two extra Mathematics courses (6 credit hours) in the first year. These programs ask for at least 50% marks.");
+      if(!hasMaths) notes.push("Computer Science, Information Technology, Software Engineering and Data Science ask for at least 50% marks. Without Mathematics you must pass 6 credit hours of Mathematics deficiency courses in the first two semesters.");
       /* Mathematics */
       if(hasMaths){ if(unk) put("mathematics","chk"); else if(m45) put("mathematics","open"); else put("mathematics","zs") } else { if(unk) put("mathematics","chk"); else if(m45) put("mathematics","open"); else put("mathematics","no") }
       /* Bio programs */
