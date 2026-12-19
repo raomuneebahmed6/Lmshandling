@@ -5,7 +5,7 @@ function $(i){return document.getElementById(i)}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function load(cb){
   if(DATA) return cb(DATA);
-  fetch("/assets/choose-degree-data.json?v=2").then(function(r){return r.json()}).then(function(d){DATA=d;cb(d)}).catch(function(){});
+  fetch("/assets/choose-degree-data.json?v=3").then(function(r){return r.json()}).then(function(d){DATA=d;cb(d)}).catch(function(){});
 }
 function pill(d,slug){return '<li><a href="/degrees/'+slug+'">'+esc(d[slug].n||d[slug].name)+'</a></li>'}
 var GEN=["accounting-finance","business-administration","commerce","bbit","public-administration","economics","mass-communication","psychology","sociology","statistics","bed-hons-elementary","bed-hons-early-childhood"];
