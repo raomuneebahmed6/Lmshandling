@@ -1040,6 +1040,14 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
 .vh-slide .vh-ribbon{display:block;background:#17346b;color:#fff;text-align:center;font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:.4rem 0}
 .vh-sample{display:block;text-align:center;color:#6b7a94;font-size:.78rem;margin-top:.2rem}
 </style>
+<style id="vh-menu">
+.vh-menu{max-width:1100px;margin:1.6rem auto 0;background:#fff;border:1px solid #dbe4f3;border-radius:16px;box-shadow:0 8px 24px rgba(15,40,90,.06);padding:1rem .6rem .8rem}
+.vh-menu-cap{text-align:center;font-weight:700;color:#22304d;margin:0 0 .6rem;font-size:.95rem}
+.vh-menu ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem}
+.vh-menu li{text-align:center;font-weight:700;font-size:.84rem;color:#111}
+.vh-menu svg{display:block;margin:0 auto .35rem;width:46px;height:46px;stroke:#111;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:560px){.vh-menu ul{grid-template-columns:repeat(5,minmax(0,1fr))}.vh-menu li{font-size:.62rem;overflow-wrap:anywhere}.vh-menu svg{width:32px;height:32px}.vh-menu{padding-left:.3rem;padding-right:.3rem}}
+</style>
 </head>
 <body>
 
@@ -1154,6 +1162,13 @@ html body #achievements-2026 .cgpa-highlight{grid-template-columns:repeat(4,minm
     <article class="vh-card reveal" data-delay="3"><span class="vh-no" aria-hidden="true">04</span><h3>Attendance</h3><p>The viewed bar fills after 25% of a lecture. You need 75% of the lectures viewed to be present.</p></article>
   </div>
   <div class="vh-marks reveal"><p>Semester marks: <b>20%</b> LMS work, <b>20%</b> midterm, <b>60%</b> final.</p></div>
+<div class="vh-menu reveal"><p class="vh-menu-cap">Your VULMS course menu</p><ul>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 14c-4-3-10-3-15-1v22c5-2 11-2 15 1 4-3 10-3 15-1V13c-5-2-11-2-15 1z"/><path d="M24 14v22"/><circle cx="24" cy="7" r="3"/></svg>Assignments</li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="16" r="6"/><circle cx="11" cy="21" r="4"/><circle cx="37" cy="21" r="4"/><path d="M13 40c0-8 5-13 11-13s11 5 11 13z"/><path d="M3 36c0-5 3-9 8-9M45 36c0-5-3-9-8-9"/></svg>GDB</li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l12 7v14l-12 7-12-7V13z"/><path d="M20 17c0-6 9-6 9 0 0 4-5 4-5 8"/><circle cx="24" cy="29" r=".6"/><circle cx="12" cy="40" r="5"/><path d="M12 37v3l2 2"/></svg>Quiz</li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="13" cy="12" r="4"/><circle cx="35" cy="36" r="4"/><path d="M8 24c0-5 4-8 8-8h10l-3-3m3 3l-3 3"/><path d="M40 24c0 5-4 8-8 8H22l3 3m-3-3l3-3"/></svg>Activity</li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20v8h6l14 8V12L14 20z"/><path d="M34 18c3 3 3 9 0 12M38 14c5 5 5 15 0 20"/></svg>Announcements</li>
+</ul></div>
 <div class="vh-sl-head reveal"><h3>How these pages look on VULMS</h3><p>A quick look at what you will see for each activity.</p></div>
 <div class="vh-slider reveal" aria-label="How VULMS pages look"><div class="vh-track" id="vhTrack">
 <article class="vh-slide"><div class="vh-bar">Assignment</div><div class="vh-body"><dl><dt>Title</dt><dd>Assignment No. 1</dd><dt>Lesson</dt><dd>Lecture topic</dd><dt>File</dt><dd>Assignment file (download)</dd><dt>Due date</dt><dd>Shown here</dd><dt>Total marks</dt><dd>10, 15 or 20</dd></dl><div class="vh-note">Open the assignment file: it has the question, the format and the deadline. One grace day is allowed.</div></div><span class="vh-ribbon">lmshandling.com</span></article>
