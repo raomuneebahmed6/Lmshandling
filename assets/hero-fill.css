@@ -105,3 +105,5 @@ html body .site-header.nav-open{top:44px;-webkit-backdrop-filter:none;backdrop-f
 /* decorative blobs must never create sideways scroll on phones */
 html body .hero-bg{overflow:hidden}
 html,body{overflow-x:clip}
+/* closed mobile menu must never peek in from the edge */
+@media (max-width:1024px){html body .main-nav:not(.open){visibility:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),visibility 0s linear .35s}html body .main-nav.open{visibility:visible;transition:transform .35s cubic-bezier(.2,.7,.2,1),visibility 0s}}
